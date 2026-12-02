@@ -1,7 +1,7 @@
 # Builds the static site and publishes it to GitHub Pages.
-# Enable it once: Settings → Pages → Source: "GitHub Actions", then
-# Settings → Secrets and variables → Actions → Variables → add ENABLE_GITHUB_PAGES = true.
-# (Skip this if you deploy with Vercel instead.)
+# One-time setup: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+# To stop deploying (e.g. when using Vercel), add the repository variable
+# DISABLE_GITHUB_PAGES = true (Settings → Secrets and variables → Actions → Variables).
 name: Deploy to GitHub Pages
 
 on:
@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   build:
-    if: ${{ vars.ENABLE_GITHUB_PAGES == 'true' }}
+    if: ${{ vars.DISABLE_GITHUB_PAGES != 'true' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
