@@ -1,11 +1,44 @@
 {
-  "courses": [],
+  "courses": [
+    {
+      "draft": false,
+      "id": "Math201",
+      "title": {
+        "en": "Linear Algebra and Differential Equations",
+        "uz": "Chiziqli algebra va differensial tenglamalar",
+        "ru": "Линейная алгебра и дифференциальные уравнения"
+      },
+      "code": "Math201",
+      "level": "undergraduate",
+      "status": "current",
+      "academicYear": "2026-2027",
+      "semester": null,
+      "description": null,
+      "syllabus": "/documents/teaching/ChA_va_DT_sillabus_Kunduzgi.pdf",
+      "materials": [
+        {
+          "label": null,
+          "url": "/documents/teaching/Lec_1.pdf"
+        }
+      ],
+      "links": []
+    }
+  ],
   "lectureNotes": [],
-  "textbooks": [],
+  "textbooks": [
+    {
+      "draft": false,
+      "title": "Differential Equations and Linear Algebra",
+      "authors": "Stephen W. Goode and Scott A. Annin",
+      "publisher": "Pearson",
+      "year": "2017",
+      "url": ""
+    }
+  ],
   "resources": [],
   "summary": {
     "en": "Teaching experience since 2010: courses in computational mathematics, numerical analysis and programming at Bukhara State University (2012–2023), mathematics at Jondor Agricultural College (2010–2012), and, since 2023, teaching at Tashkent International University.",
-    "uz": "2010 yildan beri pedagogik faoliyat: Buxoro davlat universitetida hisoblash matematikasi, sonli tahlil va dasturlash fanlari (2012–2023), Jondor qishloq xo‘jaligi kollejida matematika (2010–2012), 2023 yildan esa Toshkent xalqaro universitetida.",
-    "ru": "Преподавательский опыт с 2010 года: курсы по вычислительной математике, численному анализу и программированию в Бухарском государственном университете (2012–2023), математика в Джондорском сельскохозяйственном колледже (2010–2012), с 2023 года — преподавание в Ташкентском международном университете."
+    "ru": "Преподавательский опыт с 2010 года: курсы по вычислительной математике, численному анализу и программированию в Бухарском государственном университете (2012–2023), математика в Джондорском сельскохозяйственном колледже (2010–2012), с 2023 года — преподавание в Ташкентском международном университете.",
+    "uz": "2010 yildan beri pedagogik faoliyat: Buxoro davlat universitetida hisoblash matematikasi, sonli tahlil va dasturlash fanlari (2012–2023), Jondor qishloq xo‘jaligi kollejida matematika (2010–2012), 2023 yildan esa Toshkent xalqaro universitetida."
   }
 }
