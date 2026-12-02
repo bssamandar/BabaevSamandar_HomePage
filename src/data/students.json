@@ -7,12 +7,15 @@
   "students": [
     {
       "draft": true,
-      "name": "[SAMPLE] Student Name",
-      "category": "masters",
+      "name": "ELMURODOVA SITORA SAIDMURODOVNA",
+      "category": "phd",
       "status": "current",
-      "program": "M.Sc. Applied Mathematics",
-      "topic": "Sample topic",
-      "period": "2025–"
+      "program": null,
+      "topic": null,
+      "period": "2026-2029",
+      "currentPosition": null,
+      "url": "",
+      "photo": ""
     }
   ]
 }
