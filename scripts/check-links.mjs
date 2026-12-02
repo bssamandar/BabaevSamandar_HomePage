@@ -35,7 +35,9 @@ const broken = [];
 let checked = 0;
 for (const file of htmlFiles) {
   // Preconnect/dns-prefetch hints point at an origin, not a file.
-  const html = fs.readFileSync(file, "utf8").replace(/<link[^>]+rel="(?:preconnect|dns-prefetch)"[^>]*>/g, "");
+  const html = fs
+    .readFileSync(file, "utf8")
+    .replace(/<link[^>]+rel="(?:preconnect|dns-prefetch)"[^>]*>/g, "");
   const urls = [...html.matchAll(/\s(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
   for (const srcset of html.matchAll(/\ssrcSet="([^"]+)"/gi))
     urls.push(...srcset[1].split(",").map((s) => s.trim().split(" ")[0]));
