@@ -39,7 +39,7 @@ export interface Profile {
   shortBio: LocalizedText;
   researchInterests: LocalizedText[];
   highlights?: LocalizedText[];
-  identifiers: { orcid?: string; scopusAuthorId?: string };
+  identifiers: { orcid?: string; scopusAuthorId?: string; webOfScienceId?: string };
   links: ProfileLinks;
   contact: {
     email?: string;
@@ -108,7 +108,7 @@ export interface Research {
 }
 
 export type PublicationType =
-  "journal" | "conference" | "book" | "chapter" | "preprint" | "monograph" | "other";
+  "journal" | "conference" | "book" | "chapter" | "preprint" | "monograph" | "software" | "other";
 
 export interface Publication extends Entry {
   id: string;
@@ -154,6 +154,7 @@ export interface Course extends Entry {
 }
 
 export interface Teaching {
+  summary?: LocalizedText;
   courses: Course[];
   lectureNotes: (Entry & LinkItem & { description?: LocalizedText })[];
   textbooks: (Entry & {
@@ -205,9 +206,11 @@ export type TalkCategory =
 export interface Talk extends Entry {
   id: string;
   category: TalkCategory;
-  title: LocalizedText;
+  /** Presentation title (optional when only participation is recorded). */
+  title?: LocalizedText;
   event: LocalizedText;
-  date: string;
+  /** Leave empty for regular/recurring seminar talks. */
+  date?: string;
   endDate?: string;
   venue?: LocalizedText;
   abstract?: LocalizedText;

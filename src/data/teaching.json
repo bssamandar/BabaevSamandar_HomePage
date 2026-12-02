@@ -1,32 +1,11 @@
 {
-  "courses": [
-    {
-      "draft": true,
-      "id": "sample-numerical-analysis",
-      "title": {
-        "en": "[SAMPLE] Numerical Analysis",
-        "uz": "[NAMUNA] Sonli tahlil",
-        "ru": "[ОБРАЗЕЦ] Численный анализ"
-      },
-      "code": "MATH-000",
-      "level": "undergraduate",
-      "status": "current",
-      "academicYear": "2026–2027",
-      "semester": {
-        "en": "Fall",
-        "uz": "Kuzgi",
-        "ru": "Осенний"
-      },
-      "description": "Sample course used to preview the layout. Replace or delete.",
-      "materials": [
-        {
-          "label": "Lecture 1 (PDF)",
-          "url": "https://example.org/"
-        }
-      ]
-    }
-  ],
+  "courses": [],
   "lectureNotes": [],
   "textbooks": [],
-  "resources": []
+  "resources": [],
+  "summary": {
+    "en": "Teaching experience since 2010: courses in computational mathematics, numerical analysis and programming at Bukhara State University (2012–2023), mathematics at Jondor Agricultural College (2010–2012), and, since 2023, teaching at Tashkent International University.",
+    "uz": "2010 yildan beri pedagogik faoliyat: Buxoro davlat universitetida hisoblash matematikasi, sonli tahlil va dasturlash fanlari (2012–2023), Jondor qishloq xo‘jaligi kollejida matematika (2010–2012), 2023 yildan esa Toshkent xalqaro universitetida.",
+    "ru": "Преподавательский опыт с 2010 года: курсы по вычислительной математике, численному анализу и программированию в Бухарском государственном университете (2012–2023), математика в Джондорском сельскохозяйственном колледже (2010–2012), с 2023 года — преподавание в Ташкентском международном университете."
+  }
 }

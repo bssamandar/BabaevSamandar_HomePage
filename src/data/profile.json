@@ -1,20 +1,29 @@
 {
-  "name": { "en": "Samandar Babaev", "uz": "Samandar Babaev", "ru": "Самандар Бабаев" },
+  "name": {
+    "en": "Samandar Babaev",
+    "uz": "Samandar Babaev",
+    "ru": "Самандар Бабаев"
+  },
   "authorNameVariants": [
+    "S.S. Babaev",
+    "S.S.~Babaev",
     "Samandar Babaev",
     "S. Babaev",
     "Babaev S.",
     "Babaev, S.",
     "Babaev S",
-    "S.S. Babaev",
     "Babaev"
   ],
   "degree": {
-    "en": "Ph.D. in Computational and Discrete Mathematics",
-    "uz": "Hisoblash va diskret matematika bo‘yicha falsafa doktori (PhD)",
-    "ru": "Доктор философии (PhD) по вычислительной и дискретной математике"
+    "en": "DSc in Physics and Mathematics; Ph.D. in Computational and Discrete Mathematics",
+    "uz": "Fizika-matematika fanlari doktori (DSc); hisoblash va diskret matematika bo‘yicha falsafa doktori (PhD)",
+    "ru": "Доктор физико-математических наук (DSc); доктор философии (PhD) по вычислительной и дискретной математике"
   },
-  "position": { "en": "Associate Professor", "uz": "Dotsent", "ru": "Доцент" },
+  "position": {
+    "en": "Associate Professor",
+    "uz": "Dotsent",
+    "ru": "Доцент"
+  },
   "administrativePosition": {
     "en": "Head of the Department of Exact Sciences and Digital Technologies",
     "uz": "Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri",
@@ -35,11 +44,11 @@
     "uz": "Hisoblash matematikasi",
     "ru": "Вычислительная математика"
   },
-  "photo": "",
+  "photo": "/images/profile.webp",
   "shortBio": {
-    "en": "Samandar Babaev is an Associate Professor and Head of the Department of Exact Sciences and Digital Technologies at Tashkent International University. Dr. Babaev holds a Ph.D. in Computational and Discrete Mathematics and works in computational mathematics, with interests in numerical analysis, quadrature and cubature formulas, approximation, interpolation and spline theory, numerical methods for differential and integral equations, and computed tomography. Dr. Babaev has international research experience at KAIST (Republic of Korea) and the University of Pisa (Italy), and is a recipient of the El-Yurt Umidi scholarship.",
-    "uz": "Samandar Babaev — Toshkent xalqaro universiteti dotsenti, Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri. Hisoblash va diskret matematika bo‘yicha falsafa doktori (PhD). Ilmiy faoliyati hisoblash matematikasiga bag‘ishlangan: sonli tahlil, kvadratur va kubatur formulalar, yaqinlashishlar, interpolyatsiya va splaynlar nazariyasi, differensial va integral tenglamalarni sonli yechish usullari hamda kompyuter tomografiyasi. KAIST (Koreya Respublikasi) va Piza universitetida (Italiya) xalqaro ilmiy tajriba orttirgan, «El-yurt umidi» stipendiyasi sohibi.",
-    "ru": "Самандар Бабаев — доцент, заведующий кафедрой точных наук и цифровых технологий Ташкентского международного университета, доктор философии (PhD) по вычислительной и дискретной математике. Научные интересы лежат в области вычислительной математики: численный анализ, квадратурные и кубатурные формулы, теория приближений, интерполяции и сплайнов, численные методы решения дифференциальных и интегральных уравнений, компьютерная томография. Имеет опыт международной научной работы в KAIST (Республика Корея) и Пизанском университете (Италия), стипендиат фонда «Эл-юрт умиди»."
+    "en": "Samandar Babaev is an Associate Professor and Head of the Department of Exact Sciences and Digital Technologies at Tashkent International University. Dr. Babaev holds a DSc in Physics and Mathematics (V.I. Romanovskiy Institute of Mathematics, Uzbekistan Academy of Sciences) and a Ph.D. in Computational and Discrete Mathematics (Bukhara State University, 2021). Research focuses on optimal quadrature, cubature and interpolation formulas in Hilbert and Sobolev spaces, spline theory, numerical methods for differential and integral equations, and computed tomography. Dr. Babaev was a visiting researcher at KAIST (2019, El-Yurt Umidi Foundation fellowship) and at the University of Pisa (2017, Erasmus+ fellowship).",
+    "uz": "Samandar Babaev — Toshkent xalqaro universiteti dotsenti, Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri. Fizika-matematika fanlari doktori (DSc, O‘zbekiston Fanlar akademiyasi V.I. Romanovskiy nomidagi Matematika instituti) va hisoblash va diskret matematika bo‘yicha falsafa doktori (PhD, Buxoro davlat universiteti, 2021). Ilmiy izlanishlari Gilbert va Sobolev fazolarida optimal kvadratur, kubatur va interpolyatsion formulalar, splaynlar nazariyasi, differensial va integral tenglamalarni sonli yechish usullari hamda kompyuter tomografiyasiga bag‘ishlangan. KAIST (2019, «El-yurt umidi» jamg‘armasi stipendiyasi) va Piza universitetida (2017, Erasmus+ stipendiyasi) tashrif buyuruvchi tadqiqotchi bo‘lgan.",
+    "ru": "Самандар Бабаев — доцент, заведующий кафедрой точных наук и цифровых технологий Ташкентского международного университета. Доктор физико-математических наук (DSc, Институт математики имени В.И. Романовского АН РУз) и доктор философии (PhD) по вычислительной и дискретной математике (Бухарский государственный университет, 2021). Научные интересы: оптимальные квадратурные, кубатурные и интерполяционные формулы в гильбертовых и соболевских пространствах, теория сплайнов, численные методы решения дифференциальных и интегральных уравнений, компьютерная томография. Приглашённый исследователь в KAIST (2019, стипендия фонда «Эл-юрт умиди») и Пизанском университете (2017, стипендия Erasmus+)."
   },
   "researchInterests": [
     {
@@ -47,7 +56,11 @@
       "uz": "Hisoblash matematikasi",
       "ru": "Вычислительная математика"
     },
-    { "en": "Numerical Analysis", "uz": "Sonli tahlil", "ru": "Численный анализ" },
+    {
+      "en": "Numerical Analysis",
+      "uz": "Sonli tahlil",
+      "ru": "Численный анализ"
+    },
     {
       "en": "Quadrature and Cubature Formulas",
       "uz": "Kvadratur va kubatur formulalar",
@@ -63,7 +76,11 @@
       "uz": "Interpolyatsiya nazariyasi",
       "ru": "Теория интерполяции"
     },
-    { "en": "Spline Theory", "uz": "Splaynlar nazariyasi", "ru": "Теория сплайнов" },
+    {
+      "en": "Spline Theory",
+      "uz": "Splaynlar nazariyasi",
+      "ru": "Теория сплайнов"
+    },
     {
       "en": "Numerical Solutions of Differential Equations",
       "uz": "Differensial tenglamalarni sonli yechish",
@@ -82,29 +99,38 @@
   ],
   "highlights": [
     {
-      "en": "International research experience at KAIST and the University of Pisa",
-      "uz": "KAIST va Piza universitetida xalqaro ilmiy tajriba",
-      "ru": "Опыт научной работы в KAIST и Пизанском университете"
+      "en": "DSc in Physics and Mathematics",
+      "uz": "Fizika-matematika fanlari doktori (DSc)",
+      "ru": "Доктор физико-математических наук (DSc)"
     },
     {
-      "en": "El-Yurt Umidi scholarship recipient",
-      "uz": "«El-yurt umidi» stipendiyasi sohibi",
-      "ru": "Стипендиат фонда «Эл-юрт умиди»"
+      "en": "Visiting researcher at KAIST, Republic of Korea (2019) and the University of Pisa, Italy (2017)",
+      "uz": "KAIST, Koreya Respublikasi (2019) va Piza universiteti, Italiya (2017) da tashrif buyuruvchi tadqiqotchi",
+      "ru": "Приглашённый исследователь в KAIST, Республика Корея (2019) и Пизанском университете, Италия (2017)"
+    },
+    {
+      "en": "El-Yurt Umidi Foundation fellowship (2019) and Erasmus+ research fellowship (2017)",
+      "uz": "«El-yurt umidi» jamg‘armasi stipendiyasi (2019) va Erasmus+ ilmiy stipendiyasi (2017)",
+      "ru": "Стипендия фонда «Эл-юрт умиди» (2019) и исследовательская стипендия Erasmus+ (2017)"
     }
   ],
-  "identifiers": { "orcid": "0000-0002-1511-0945", "scopusAuthorId": "57214047589" },
+  "identifiers": {
+    "orcid": "0000-0002-1511-0945",
+    "scopusAuthorId": "57214047589",
+    "webOfScienceId": "AAW-7818-2020"
+  },
   "links": {
     "googleScholar": "",
     "orcid": "https://orcid.org/0000-0002-1511-0945",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57214047589",
-    "webOfScience": "",
+    "webOfScience": "https://www.webofscience.com/wos/author/record/AAW-7818-2020",
     "researchGate": "",
     "github": "",
     "university": "",
-    "email": ""
+    "email": "samandar.babayev@tiumail.uz"
   },
   "contact": {
-    "email": "",
+    "email": "samandar.babayev@tiumail.uz",
     "office": "",
     "university": {
       "en": "Tashkent International University",

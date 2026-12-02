@@ -79,7 +79,7 @@ export function getStudents(): Students {
 export const getProjects = () =>
   visible(projectsJson as Project[]).sort((a, b) => (b.start ?? "").localeCompare(a.start ?? ""));
 export const getTalks = () =>
-  visible(talksJson as Talk[]).sort((a, b) => b.date.localeCompare(a.date));
+  visible(talksJson as Talk[]).sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
 export const getAwards = () =>
   visible(awardsJson as Award[]).sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
 export const getVisits = () =>

@@ -1,32 +1,182 @@
 [
   {
-    "id": "kaist",
+    "id": "dgist-2026",
     "type": "visit",
-    "host": "KAIST — Korea Advanced Institute of Science and Technology",
-    "country": { "en": "Republic of Korea", "uz": "Koreya Respublikasi", "ru": "Республика Корея" },
-    "city": { "en": "Daejeon", "uz": "Tejon", "ru": "Тэджон" },
+    "host": "DGIST — Daegu Gyeongbuk Institute of Science and Technology",
+    "country": {
+      "en": "Republic of Korea",
+      "uz": "Koreya Respublikasi",
+      "ru": "Республика Корея"
+    },
+    "city": {
+      "en": "Daegu",
+      "uz": "Tegu",
+      "ru": "Тэгу"
+    },
+    "start": "2026-07-04",
+    "end": "2026-07-19",
     "purpose": {
-      "en": "International research experience",
-      "uz": "Xalqaro ilmiy tajriba",
-      "ru": "Международная научная работа"
+      "en": "Scientific visit",
+      "uz": "Ilmiy tashrif",
+      "ru": "Научный визит"
+    }
+  },
+  {
+    "id": "istanbul-ticaret-2025",
+    "type": "visit",
+    "host": {
+      "en": "Istanbul Ticaret University",
+      "uz": "Istanbul Tijorat universiteti",
+      "ru": "Стамбульский коммерческий университет"
+    },
+    "country": {
+      "en": "Türkiye",
+      "uz": "Turkiya",
+      "ru": "Турция"
+    },
+    "city": {
+      "en": "Istanbul",
+      "uz": "Istanbul",
+      "ru": "Стамбул"
+    },
+    "start": "2025-11-02",
+    "end": "2025-11-09",
+    "purpose": {
+      "en": "First Academic Staff Mobility within the Orhun Exchange Program",
+      "uz": "Orhun almashinuv dasturi doirasidagi birinchi akademik xodimlar mobilligi",
+      "ru": "Первая академическая мобильность преподавателей в рамках программы обмена Orhun"
+    },
+    "activities": {
+      "en": "Talk at the scientific seminar of the Department of Mathematics (4 November 2025).",
+      "uz": "Matematika kafedrasi ilmiy seminarida ma’ruza (2025 yil 4 noyabr).",
+      "ru": "Доклад на научном семинаре кафедры математики (4 ноября 2025 г.)."
+    }
+  },
+  {
+    "id": "sfedu-2021",
+    "type": "internship",
+    "host": {
+      "en": "Southern Federal University",
+      "uz": "Janubiy federal universitet",
+      "ru": "Южный федеральный университет"
+    },
+    "country": {
+      "en": "Russia",
+      "uz": "Rossiya",
+      "ru": "Россия"
+    },
+    "city": {
+      "en": "Rostov-on-Don",
+      "uz": "Rostov-na-Donu",
+      "ru": "Ростов-на-Дону"
+    },
+    "start": "2021-12-17",
+    "end": "2021-12-24",
+    "purpose": {
+      "en": "Scientific and methodological internship",
+      "uz": "Ilmiy-metodik stajirovka",
+      "ru": "Научно-методическая стажировка"
+    }
+  },
+  {
+    "id": "kaist",
+    "type": "visiting-position",
+    "host": "KAIST — Korea Advanced Institute of Science and Technology",
+    "country": {
+      "en": "Republic of Korea",
+      "uz": "Koreya Respublikasi",
+      "ru": "Республика Корея"
+    },
+    "city": {
+      "en": "Daejeon",
+      "uz": "Tejon",
+      "ru": "Тэджон"
+    },
+    "department": {
+      "en": "Department of Mathematical Sciences",
+      "uz": "Matematika fanlari bo‘limi",
+      "ru": "Отделение математических наук"
+    },
+    "start": "2019-08",
+    "end": "2019-10",
+    "purpose": {
+      "en": "Visiting researcher (El-Yurt Umidi Foundation fellowship)",
+      "uz": "Tashrif buyuruvchi tadqiqotchi («El-yurt umidi» jamg‘armasi stipendiyasi)",
+      "ru": "Приглашённый исследователь (стипендия фонда «Эл-юрт умиди»)"
+    },
+    "activities": {
+      "en": "Research in Professor Chang-Ock Lee's group in computational mathematics.",
+      "uz": "Professor Chang-Ok Li guruhida hisoblash matematikasi bo‘yicha tadqiqotlar.",
+      "ru": "Исследования в группе профессора Чанг-Ок Ли по вычислительной математике."
     },
     "url": "https://www.kaist.ac.kr/en/"
   },
   {
     "id": "university-of-pisa",
-    "type": "visit",
+    "type": "visiting-position",
     "host": {
       "en": "University of Pisa",
       "uz": "Piza universiteti",
       "ru": "Пизанский университет"
     },
-    "country": { "en": "Italy", "uz": "Italiya", "ru": "Италия" },
-    "city": { "en": "Pisa", "uz": "Piza", "ru": "Пиза" },
+    "country": {
+      "en": "Italy",
+      "uz": "Italiya",
+      "ru": "Италия"
+    },
+    "city": {
+      "en": "Pisa",
+      "uz": "Piza",
+      "ru": "Пиза"
+    },
+    "department": {
+      "en": "Department of Mathematics",
+      "uz": "Matematika bo‘limi",
+      "ru": "Математический факультет"
+    },
+    "start": "2017-09",
+    "end": "2017-12",
     "purpose": {
-      "en": "International research experience",
-      "uz": "Xalqaro ilmiy tajriba",
-      "ru": "Международная научная работа"
+      "en": "Visiting researcher (Erasmus+ KA107 fellowship)",
+      "uz": "Tashrif buyuruvchi tadqiqotchi (Erasmus+ KA107 stipendiyasi)",
+      "ru": "Приглашённый исследователь (стипендия Erasmus+ KA107)"
+    },
+    "activities": {
+      "en": "Research in Professor Dario A. Bini's group in numerical analysis; talk at Professor Bini's workshop (8 November 2017).",
+      "uz": "Professor Dario A. Bini guruhida sonli tahlil bo‘yicha tadqiqotlar; professor Bini seminarida ma’ruza (2017 yil 8 noyabr).",
+      "ru": "Исследования в группе профессора Дарио А. Бини по численному анализу; доклад на семинаре профессора Бини (8 ноября 2017 г.)."
     },
     "url": "https://www.unipi.it/en/"
+  },
+  {
+    "id": "kaunas-2015",
+    "type": "collaboration",
+    "host": {
+      "en": "Kaunas University of Technology",
+      "uz": "Kaunas texnologiya universiteti",
+      "ru": "Каунасский технологический университет"
+    },
+    "country": {
+      "en": "Lithuania",
+      "uz": "Litva",
+      "ru": "Литва"
+    },
+    "city": {
+      "en": "Kaunas",
+      "uz": "Kaunas",
+      "ru": "Каунас"
+    },
+    "start": "2015-06-09",
+    "end": "2015-06-19",
+    "purpose": {
+      "en": "Team member, TEMPUS project “PROMIS: Professional Master's Network of Information Technologies as Second Competence”",
+      "uz": "TEMPUS «PROMIS» loyihasi jamoasi a’zosi",
+      "ru": "Участник команды проекта TEMPUS «PROMIS»"
+    },
+    "activities": {
+      "en": "Talk at the seminar of the Department of Information Technologies (16–18 June 2015).",
+      "uz": "Axborot texnologiyalari kafedrasi seminarida ma’ruza (2015 yil 16–18 iyun).",
+      "ru": "Доклад на семинаре кафедры информационных технологий (16–18 июня 2015 г.)."
+    }
   }
 ]

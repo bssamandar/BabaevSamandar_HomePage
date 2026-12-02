@@ -80,6 +80,11 @@ export function ProfileSidebar({ locale }: { locale: Locale }) {
             Scopus Author ID: {profile.identifiers.scopusAuthorId}
           </p>
         ) : null}
+        {profile.identifiers.webOfScienceId ? (
+          <p className="text-muted text-xs">
+            Web of Science ResearcherID: {profile.identifiers.webOfScienceId}
+          </p>
+        ) : null}
       </div>
     </aside>
   );

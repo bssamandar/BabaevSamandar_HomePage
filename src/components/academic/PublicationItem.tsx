@@ -53,7 +53,7 @@ export function PublicationItem({
       itemType="https://schema.org/ScholarlyArticle"
     >
       <h3 className="font-sans text-base leading-snug font-semibold" itemProp="name">
-        {pub.title}
+        <span dangerouslySetInnerHTML={{ __html: pub.titleHtml }} />
         {pub.selected ? (
           <span className="text-accent-soft ml-2 align-middle text-xs font-normal">
             ★ {labels.selected}

@@ -1,31 +1,99 @@
 {
   "summary": {
-    "en": "Samandar Babaev is a researcher in computational mathematics and an Associate Professor at Tashkent International University, where Dr. Babaev also heads the Department of Exact Sciences and Digital Technologies. Research work focuses on numerical analysis, in particular quadrature and cubature formulas, approximation, interpolation and spline theory, numerical methods for differential and integral equations, and mathematical problems of computed tomography.\n\nDr. Babaev holds a Ph.D. in Computational and Discrete Mathematics and has international research experience at KAIST (Korea Advanced Institute of Science and Technology) and the University of Pisa. Dr. Babaev is a recipient of the El-Yurt Umidi scholarship.",
-    "uz": "Samandar Babaev — hisoblash matematikasi sohasidagi tadqiqotchi, Toshkent xalqaro universiteti dotsenti va Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri. Ilmiy ishlari sonli tahlilga, xususan kvadratur va kubatur formulalar, yaqinlashishlar, interpolyatsiya va splaynlar nazariyasi, differensial va integral tenglamalarni sonli yechish usullari hamda kompyuter tomografiyasining matematik masalalariga qaratilgan.\n\nHisoblash va diskret matematika bo‘yicha falsafa doktori (PhD). KAIST (Koreya ilg‘or fan va texnologiyalar instituti) va Piza universitetida xalqaro ilmiy tajriba orttirgan, «El-yurt umidi» stipendiyasi sohibi.",
-    "ru": "Самандар Бабаев — исследователь в области вычислительной математики, доцент Ташкентского международного университета и заведующий кафедрой точных наук и цифровых технологий. Научная работа посвящена численному анализу, в частности квадратурным и кубатурным формулам, теории приближений, интерполяции и сплайнов, численным методам решения дифференциальных и интегральных уравнений, а также математическим задачам компьютерной томографии.\n\nДоктор философии (PhD) по вычислительной и дискретной математике. Имеет опыт международной научной работы в KAIST (Корейский передовой институт науки и технологий) и Пизанском университете; стипендиат фонда «Эл-юрт умиди»."
+    "en": "Samandar Babaev is a mathematician working in computational mathematics. Since September 2024 Dr. Babaev has been an Associate Professor and Head of the Department of Exact Sciences and Digital Technologies at Tashkent International University, after joining the university as an Associate Professor in 2023. Before that, Dr. Babaev taught for more than ten years at the Department of Applied Mathematics and Information Technologies of Bukhara State University and worked as a senior researcher at the Bukhara Branch of the V.I. Romanovskiy Institute of Mathematics.\n\nDr. Babaev received the Bachelor's (2010) and Master's (2012) degrees and the Ph.D. in Computational and Discrete Mathematics (2021, supervisor Professor A.R. Hayotov) from Bukhara State University, and completed DSc research at the V.I. Romanovskiy Institute of Mathematics of the Uzbekistan Academy of Sciences (2022–2026).\n\nResearch centres on the construction of optimal quadrature, cubature and interpolation formulas in Hilbert and Sobolev spaces and their applications to integral equations, fractional integrals, Fourier integrals and computed tomography. International experience includes research stays at KAIST (Professor Chang-Ock Lee's group, 2019) and the University of Pisa (Professor Dario A. Bini's group, 2017), and visits to DGIST, Istanbul Ticaret University, Southern Federal University and Kaunas University of Technology.",
+    "uz": "Samandar Babaev — hisoblash matematikasi sohasida ishlovchi matematik. 2023 yildan Toshkent xalqaro universiteti dotsenti, 2024 yil sentyabridan Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri. Bungacha o‘n yildan ortiq Buxoro davlat universitetining Amaliy matematika va axborot texnologiyalari kafedrasida dars bergan hamda V.I. Romanovskiy nomidagi Matematika instituti Buxoro bo‘limida katta ilmiy xodim bo‘lib ishlagan.\n\nBuxoro davlat universitetida bakalavriat (2010), magistratura (2012) va hisoblash va diskret matematika bo‘yicha PhD (2021, ilmiy rahbar — professor A.R. Hayotov) darajalarini olgan, O‘zbekiston Fanlar akademiyasi V.I. Romanovskiy nomidagi Matematika institutida DSc tadqiqotlarini olib borgan (2022–2026).\n\nIlmiy ishlari Gilbert va Sobolev fazolarida optimal kvadratur, kubatur va interpolyatsion formulalarni qurish hamda ularni integral tenglamalar, kasr tartibli integrallar, Furye integrallari va kompyuter tomografiyasiga tatbiq etishga qaratilgan. KAIST (professor Chang-Ok Li guruhi, 2019) va Piza universitetida (professor Dario A. Bini guruhi, 2017) ilmiy stajirovkalarda bo‘lgan, DGIST, Istanbul Tijorat universiteti, Janubiy federal universitet va Kaunas texnologiya universitetiga tashrif buyurgan.",
+    "ru": "Самандар Бабаев — математик, специалист в области вычислительной математики. С 2023 года доцент Ташкентского международного университета, с сентября 2024 года — заведующий кафедрой точных наук и цифровых технологий. Ранее более десяти лет преподавал на кафедре прикладной математики и информационных технологий Бухарского государственного университета и работал старшим научным сотрудником Бухарского отделения Института математики имени В.И. Романовского.\n\nОкончил бакалавриат (2010) и магистратуру (2012) Бухарского государственного университета, там же получил степень PhD по вычислительной и дискретной математике (2021, научный руководитель — профессор А.Р. Хаётов); докторские (DSc) исследования выполнены в Институте математики имени В.И. Романовского АН РУз (2022–2026).\n\nНаучная работа посвящена построению оптимальных квадратурных, кубатурных и интерполяционных формул в гильбертовых и соболевских пространствах и их приложениям к интегральным уравнениям, дробным интегралам, интегралам Фурье и компьютерной томографии. Проходил научные стажировки в KAIST (группа профессора Чанг-Ок Ли, 2019) и Пизанском университете (группа профессора Дарио А. Бини, 2017), посещал DGIST, Стамбульский коммерческий университет, Южный федеральный университет и Каунасский технологический университет."
   },
   "education": [
     {
+      "period": "2022 – 2026",
       "title": {
-        "en": "Ph.D. in Computational and Discrete Mathematics",
-        "uz": "Hisoblash va diskret matematika bo‘yicha falsafa doktori (PhD)",
-        "ru": "Доктор философии (PhD) по вычислительной и дискретной математике"
+        "en": "DSc (Doctor of Sciences in Physics and Mathematics)",
+        "uz": "Fizika-matematika fanlari doktori (DSc)",
+        "ru": "Доктор физико-математических наук (DSc)"
+      },
+      "organization": {
+        "en": "V.I. Romanovskiy Institute of Mathematics, Uzbekistan Academy of Sciences",
+        "uz": "O‘zbekiston Fanlar akademiyasi V.I. Romanovskiy nomidagi Matematika instituti",
+        "ru": "Институт математики имени В.И. Романовского АН Республики Узбекистан"
+      },
+      "location": {
+        "en": "Tashkent, Uzbekistan",
+        "uz": "Toshkent, O‘zbekiston",
+        "ru": "Ташкент, Узбекистан"
       }
     },
     {
-      "draft": true,
-      "period": "20XX – 20XX",
-      "title": "[SAMPLE] M.Sc. in Applied Mathematics",
-      "organization": "University name",
-      "description": "Replace with verified degree details or delete this entry."
+      "period": "2019 – 2021",
+      "title": {
+        "en": "Ph.D. in Computational and Discrete Mathematics",
+        "uz": "Hisoblash va diskret matematika bo‘yicha falsafa doktori (PhD)",
+        "ru": "PhD по вычислительной и дискретной математике"
+      },
+      "organization": {
+        "en": "Bukhara State University",
+        "uz": "Buxoro davlat universiteti",
+        "ru": "Бухарский государственный университет"
+      },
+      "location": {
+        "en": "Bukhara, Uzbekistan",
+        "uz": "Buxoro, O‘zbekiston",
+        "ru": "Бухара, Узбекистан"
+      },
+      "description": {
+        "en": "Supervisor: Professor A.R. Hayotov",
+        "uz": "Ilmiy rahbar: professor A.R. Hayotov",
+        "ru": "Научный руководитель: профессор А.Р. Хаётов"
+      }
+    },
+    {
+      "period": "2010 – 2012",
+      "title": {
+        "en": "Master's degree in Applied Mathematics and Information Technologies",
+        "uz": "Amaliy matematika va axborot texnologiyalari bo‘yicha magistr",
+        "ru": "Магистр прикладной математики и информационных технологий"
+      },
+      "organization": {
+        "en": "Bukhara State University",
+        "uz": "Buxoro davlat universiteti",
+        "ru": "Бухарский государственный университет"
+      },
+      "location": {
+        "en": "Bukhara, Uzbekistan",
+        "uz": "Buxoro, O‘zbekiston",
+        "ru": "Бухара, Узбекистан"
+      }
+    },
+    {
+      "period": "2006 – 2010",
+      "title": {
+        "en": "Bachelor's degree in Applied Mathematics and Informatics",
+        "uz": "Amaliy matematika va informatika bo‘yicha bakalavr",
+        "ru": "Бакалавр прикладной математики и информатики"
+      },
+      "organization": {
+        "en": "Bukhara State University",
+        "uz": "Buxoro davlat universiteti",
+        "ru": "Бухарский государственный университет"
+      },
+      "location": {
+        "en": "Bukhara, Uzbekistan",
+        "uz": "Buxoro, O‘zbekiston",
+        "ru": "Бухара, Узбекистан"
+      }
     }
   ],
   "appointments": [
     {
+      "period": {
+        "en": "09.2024 – present",
+        "uz": "09.2024 – hozirgacha",
+        "ru": "09.2024 – н. в."
+      },
       "title": {
-        "en": "Head of the Department of Exact Sciences and Digital Technologies",
-        "uz": "Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri",
-        "ru": "Заведующий кафедрой точных наук и цифровых технологий"
+        "en": "Associate Professor and Head of the Department of Exact Sciences and Digital Technologies",
+        "uz": "Dotsent, Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri",
+        "ru": "Доцент, заведующий кафедрой точных наук и цифровых технологий"
       },
       "organization": {
         "en": "Tashkent International University",
@@ -39,7 +107,12 @@
       }
     },
     {
-      "title": { "en": "Associate Professor", "uz": "Dotsent", "ru": "Доцент" },
+      "period": "09.2023 – 07.2024",
+      "title": {
+        "en": "Associate Professor",
+        "uz": "Dotsent",
+        "ru": "Доцент"
+      },
       "organization": {
         "en": "Tashkent International University",
         "uz": "Toshkent xalqaro universiteti",
@@ -49,53 +122,179 @@
         "en": "Tashkent, Uzbekistan",
         "uz": "Toshkent, O‘zbekiston",
         "ru": "Ташкент, Узбекистан"
+      }
+    },
+    {
+      "period": "09.2012 – 01.2021; 09.2021 – 01.2023",
+      "title": {
+        "en": "Associate Professor, Department of Applied Mathematics and Information Technologies, Faculty of Physics and Mathematics",
+        "uz": "Dotsent, Fizika-matematika fakulteti, Amaliy matematika va axborot texnologiyalari kafedrasi",
+        "ru": "Доцент кафедры прикладной математики и информационных технологий физико-математического факультета"
+      },
+      "organization": {
+        "en": "Bukhara State University",
+        "uz": "Buxoro davlat universiteti",
+        "ru": "Бухарский государственный университет"
+      },
+      "location": {
+        "en": "Bukhara, Uzbekistan",
+        "uz": "Buxoro, O‘zbekiston",
+        "ru": "Бухара, Узбекистан"
+      },
+      "description": {
+        "en": "Courses in computational mathematics, numerical analysis and programming.",
+        "uz": "Hisoblash matematikasi, sonli tahlil va dasturlash fanlaridan darslar.",
+        "ru": "Курсы по вычислительной математике, численному анализу и программированию."
+      }
+    },
+    {
+      "period": "09.2010 – 06.2012",
+      "title": {
+        "en": "Mathematics Instructor",
+        "uz": "Matematika o‘qituvchisi",
+        "ru": "Преподаватель математики"
+      },
+      "organization": {
+        "en": "Jondor Agricultural College",
+        "uz": "Jondor qishloq xo‘jaligi kolleji",
+        "ru": "Джондорский сельскохозяйственный колледж"
+      },
+      "location": {
+        "en": "Bukhara, Uzbekistan",
+        "uz": "Buxoro, O‘zbekiston",
+        "ru": "Бухара, Узбекистан"
       }
     }
   ],
   "researchExperience": [
     {
+      "period": "2022 – 2026",
       "title": {
-        "en": "International research experience",
-        "uz": "Xalqaro ilmiy tajriba",
-        "ru": "Международная научная работа"
+        "en": "DSc researcher",
+        "uz": "DSc tadqiqotchisi",
+        "ru": "Докторант (DSc)"
+      },
+      "organization": {
+        "en": "V.I. Romanovskiy Institute of Mathematics, Uzbekistan Academy of Sciences",
+        "uz": "O‘zbekiston Fanlar akademiyasi V.I. Romanovskiy nomidagi Matematika instituti",
+        "ru": "Институт математики имени В.И. Романовского АН Республики Узбекистан"
+      },
+      "location": {
+        "en": "Tashkent, Uzbekistan",
+        "uz": "Toshkent, O‘zbekiston",
+        "ru": "Ташкент, Узбекистан"
+      }
+    },
+    {
+      "period": "06.2020 – 01.2022",
+      "title": {
+        "en": "Senior Researcher",
+        "uz": "Katta ilmiy xodim",
+        "ru": "Старший научный сотрудник"
+      },
+      "organization": {
+        "en": "Bukhara Branch, V.I. Romanovskiy Institute of Mathematics, Uzbekistan Academy of Sciences",
+        "uz": "O‘zbekiston Fanlar akademiyasi V.I. Romanovskiy nomidagi Matematika instituti Buxoro bo‘limi",
+        "ru": "Бухарское отделение Института математики имени В.И. Романовского АН РУз"
+      },
+      "location": {
+        "en": "Bukhara, Uzbekistan",
+        "uz": "Buxoro, O‘zbekiston",
+        "ru": "Бухара, Узбекистан"
+      }
+    },
+    {
+      "period": "01.2019 – 05.2021",
+      "title": {
+        "en": "Ph.D. researcher, Department of Applied Mathematics",
+        "uz": "Amaliy matematika kafedrasi tayanch doktoranti (PhD)",
+        "ru": "Докторант (PhD) кафедры прикладной математики"
+      },
+      "organization": {
+        "en": "Bukhara State University",
+        "uz": "Buxoro davlat universiteti",
+        "ru": "Бухарский государственный университет"
+      },
+      "location": {
+        "en": "Bukhara, Uzbekistan",
+        "uz": "Buxoro, O‘zbekiston",
+        "ru": "Бухара, Узбекистан"
+      },
+      "description": {
+        "en": "Computational mathematics; supervisor Professor A.R. Hayotov.",
+        "uz": "Hisoblash matematikasi; ilmiy rahbar — professor A.R. Hayotov.",
+        "ru": "Вычислительная математика; научный руководитель — профессор А.Р. Хаётов."
+      }
+    },
+    {
+      "period": "2017 – 2020",
+      "title": {
+        "en": "Project member: “Construction of Optimal Methods for Approximate Solution of Differential and Integral Equations in Hilbert Spaces”",
+        "uz": "Loyiha ishtirokchisi: «Gilbert fazolarida differensial va integral tenglamalarni taqribiy yechishning optimal usullarini qurish»",
+        "ru": "Участник проекта «Построение оптимальных методов приближённого решения дифференциальных и интегральных уравнений в гильбертовых пространствах»"
+      }
+    }
+  ],
+  "collaborations": [],
+  "visitingPositions": [
+    {
+      "period": "08.2019 – 10.2019",
+      "title": {
+        "en": "Visiting Researcher, Department of Mathematical Sciences",
+        "uz": "Tashrif buyuruvchi tadqiqotchi, Matematika fanlari bo‘limi",
+        "ru": "Приглашённый исследователь, отделение математических наук"
       },
       "organization": "KAIST — Korea Advanced Institute of Science and Technology",
       "location": {
         "en": "Daejeon, Republic of Korea",
         "uz": "Tejon, Koreya Respublikasi",
         "ru": "Тэджон, Республика Корея"
+      },
+      "description": {
+        "en": "Professor Chang-Ock Lee's research group, computational mathematics; El-Yurt Umidi Foundation fellowship.",
+        "uz": "Professor Chang-Ok Li ilmiy guruhi, hisoblash matematikasi; «El-yurt umidi» jamg‘armasi stipendiyasi.",
+        "ru": "Научная группа профессора Чанг-Ок Ли, вычислительная математика; стипендия фонда «Эл-юрт умиди»."
       }
     },
     {
+      "period": "09.2017 – 12.2017",
       "title": {
-        "en": "International research experience",
-        "uz": "Xalqaro ilmiy tajriba",
-        "ru": "Международная научная работа"
+        "en": "Visiting Researcher, Department of Mathematics",
+        "uz": "Tashrif buyuruvchi tadqiqotchi, Matematika bo‘limi",
+        "ru": "Приглашённый исследователь, математический факультет"
       },
       "organization": {
         "en": "University of Pisa",
         "uz": "Piza universiteti",
         "ru": "Пизанский университет"
       },
-      "location": { "en": "Pisa, Italy", "uz": "Piza, Italiya", "ru": "Пиза, Италия" }
+      "location": {
+        "en": "Pisa, Italy",
+        "uz": "Piza, Italiya",
+        "ru": "Пиза, Италия"
+      },
+      "description": {
+        "en": "Professor Dario A. Bini's research group, numerical analysis; Erasmus+ KA107 fellowship.",
+        "uz": "Professor Dario A. Bini ilmiy guruhi, sonli tahlil; Erasmus+ KA107 stipendiyasi.",
+        "ru": "Научная группа профессора Дарио А. Бини, численный анализ; стипендия Erasmus+ KA107."
+      }
     }
   ],
-  "collaborations": [],
-  "visitingPositions": [],
-  "memberships": [
-    {
-      "draft": true,
-      "period": "20XX – present",
-      "title": "[SAMPLE] Member",
-      "organization": "Professional society name"
-    }
-  ],
+  "memberships": [],
   "service": [
     {
-      "draft": true,
-      "period": "20XX – present",
-      "title": "[SAMPLE] Reviewer",
-      "organization": "Journal name"
+      "title": {
+        "en": "Mentoring high school students for mathematics competitions and university admissions",
+        "uz": "Maktab o‘quvchilarini matematika olimpiadalari va oliy o‘quv yurtlariga kirishga tayyorlash",
+        "ru": "Подготовка школьников к математическим олимпиадам и поступлению в вузы"
+      }
+    },
+    {
+      "title": {
+        "en": "Guiding prospective Ph.D. candidates in mathematics in applying to leading universities",
+        "uz": "Matematika yo‘nalishidagi bo‘lajak PhD nomzodlariga nufuzli universitetlarga hujjat topshirishda yo‘l-yo‘riq berish",
+        "ru": "Консультирование будущих аспирантов-математиков при поступлении в ведущие университеты"
+      }
     }
   ]
 }

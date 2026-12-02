@@ -1,14 +1,43 @@
 [
   {
-    "draft": true,
-    "id": "sample-news",
-    "date": "2026-11-01",
+    "id": "dgist-2026",
+    "date": "2026-07-04",
+    "category": "visit",
+    "text": {
+      "en": "Scientific visit to DGIST (Daegu Gyeongbuk Institute of Science and Technology), Daegu, Republic of Korea, 4–19 July 2026.",
+      "uz": "DGIST (Tegu, Koreya Respublikasi)ga ilmiy tashrif, 2026 yil 4–19 iyul.",
+      "ru": "Научный визит в DGIST (Тэгу, Республика Корея), 4–19 июля 2026 г."
+    }
+  },
+  {
+    "id": "russian-math-2026",
+    "date": "2026",
     "category": "publication",
     "text": {
-      "en": "[SAMPLE] A new paper has been accepted.",
-      "uz": "[NAMUNA] Yangi maqola qabul qilindi.",
-      "ru": "[ОБРАЗЕЦ] Новая статья принята к публикации."
+      "en": "Two papers with A.R. Hayotov and co-authors published in Russian Mathematics, Vol. 70 (2026).",
+      "uz": "A.R. Hayotov va hammualliflar bilan ikkita maqola Russian Mathematics jurnalida chop etildi, 70-jild (2026).",
+      "ru": "Две статьи с А.Р. Хаётовым и соавторами опубликованы в журнале Russian Mathematics, т. 70 (2026)."
     },
-    "publication": "sample-2025-journal"
+    "publication": "hayotov2026rusmath-fourier"
+  },
+  {
+    "id": "istanbul-2025",
+    "date": "2025-11-02",
+    "category": "visit",
+    "text": {
+      "en": "Academic staff mobility at Istanbul Ticaret University (Orhun Exchange Program), including a talk at the Department of Mathematics seminar.",
+      "uz": "Istanbul Tijorat universitetida akademik mobillik (Orhun dasturi), Matematika kafedrasi seminarida ma’ruza.",
+      "ru": "Академическая мобильность в Стамбульском коммерческом университете (программа Orhun), доклад на семинаре кафедры математики."
+    }
+  },
+  {
+    "id": "head-2024",
+    "date": "2024-09",
+    "category": "appointment",
+    "text": {
+      "en": "Appointed Head of the Department of Exact Sciences and Digital Technologies, Tashkent International University.",
+      "uz": "Toshkent xalqaro universiteti Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri etib tayinlandi.",
+      "ru": "Назначен заведующим кафедрой точных наук и цифровых технологий Ташкентского международного университета."
+    }
   }
 ]

@@ -58,7 +58,16 @@ for (const [loc] of [["uz"], ["ru"]]) {
 // Publications
 const pubs = read(`${D}/publications.json`) ?? [];
 const pubIds = uniqueIds(pubs, "publications.json");
-const TYPES = ["journal", "conference", "book", "chapter", "preprint", "monograph", "other"];
+const TYPES = [
+  "journal",
+  "conference",
+  "book",
+  "chapter",
+  "preprint",
+  "monograph",
+  "software",
+  "other",
+];
 pubs.forEach((p, i) => {
   const w = `publications.json[${i}] ${p.id ?? ""}`;
   need(p, ["id", "type", "title", "authors", "year"], w);
@@ -93,7 +102,7 @@ pubs.forEach((p) =>
 // Simple lists
 const lists = {
   "news.json": ["id", "date", "text"],
-  "talks.json": ["id", "category", "title", "event", "date"],
+  "talks.json": ["id", "category", "event"],
   "awards.json": ["id", "category", "title", "organization"],
   "visits.json": ["id", "type", "host", "country"],
   "projects.json": ["id", "status", "title"],

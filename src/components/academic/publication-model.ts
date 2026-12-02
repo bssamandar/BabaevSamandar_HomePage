@@ -1,12 +1,13 @@
 import type { Publication } from "@/types/content";
 import { profile, asset } from "@/lib/site";
 import { doiUrl, toBibtex } from "@/lib/bibtex";
-import { renderMarkdown } from "@/lib/markdown";
+import { renderInline, renderMarkdown } from "@/lib/markdown";
 
 export interface PublicationView {
   id: string;
   type: Publication["type"];
   title: string;
+  titleHtml: string;
   authors: { name: string; me: boolean }[];
   year: number;
   venue: string;
@@ -42,6 +43,7 @@ export async function toView(p: Publication): Promise<PublicationView> {
     id: p.id,
     type: p.type,
     title: p.title,
+    titleHtml: await renderInline(p.title),
     authors: p.authors.map((name) => ({ name, me: isMe(name) })),
     year: p.year,
     venue: venueParts.join(", "),

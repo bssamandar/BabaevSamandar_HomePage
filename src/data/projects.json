@@ -1,15 +1,14 @@
 [
   {
-    "draft": true,
-    "id": "sample-project",
-    "status": "ongoing",
-    "title": "[SAMPLE] Research project title",
-    "description": "Sample project. Replace or delete.",
-    "funder": "Funding organization",
-    "grantNumber": "XX-0000",
-    "pi": "S. Babaev",
-    "members": ["S. Babaev"],
-    "start": "2025-01",
-    "end": "2027-12"
+    "id": "optimal-methods-2017",
+    "status": "completed",
+    "title": {
+      "en": "Construction of Optimal Methods for Approximate Solution of Differential and Integral Equations in Hilbert Spaces",
+      "uz": "Gilbert fazolarida differensial va integral tenglamalarni taqribiy yechishning optimal usullarini qurish",
+      "ru": "Построение оптимальных методов приближённого решения дифференциальных и интегральных уравнений в гильбертовых пространствах"
+    },
+    "members": ["S.S. Babaev (project member)"],
+    "start": "2017",
+    "end": "2020"
   }
 ]

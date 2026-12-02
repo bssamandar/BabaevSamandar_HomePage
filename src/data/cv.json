@@ -1,8 +1,28 @@
 {
-  "skills": [],
+  "skills": [
+    {
+      "en": "Programming: MATLAB, Python, Maple, MathCAD, Visual C++, C#, Java",
+      "uz": "Dasturlash: MATLAB, Python, Maple, MathCAD, Visual C++, C#, Java",
+      "ru": "Программирование: MATLAB, Python, Maple, MathCAD, Visual C++, C#, Java"
+    },
+    {
+      "en": "Teaching informatics and computer science courses",
+      "uz": "Informatika va kompyuter fanlarini o‘qitish",
+      "ru": "Преподавание информатики и компьютерных наук"
+    },
+    {
+      "en": "Coach of the chess team, Bukhara State University",
+      "uz": "Buxoro davlat universiteti shaxmat jamoasi murabbiyi",
+      "ru": "Тренер шахматной команды Бухарского государственного университета"
+    },
+    {
+      "en": "Team leader of the student programming olympiad group, Bukhara State University",
+      "uz": "Buxoro davlat universiteti talabalar dasturlash olimpiadasi guruhi rahbari",
+      "ru": "Руководитель студенческой группы олимпиадного программирования БухГУ"
+    }
+  ],
   "languages": [
     {
-      "draft": true,
       "language": {
         "en": "Uzbek",
         "uz": "O‘zbek tili",
@@ -15,13 +35,28 @@
       }
     },
     {
-      "draft": true,
       "language": {
         "en": "English",
         "uz": "Ingliz tili",
         "ru": "Английский"
       },
-      "level": "Sample level"
+      "level": {
+        "en": "B2 (CEFR)",
+        "uz": "B2 (CEFR)",
+        "ru": "B2 (CEFR)"
+      }
+    },
+    {
+      "language": {
+        "en": "Russian",
+        "uz": "Rus tili",
+        "ru": "Русский"
+      },
+      "level": {
+        "en": "B1–B2 (CEFR)",
+        "uz": "B1–B2 (CEFR)",
+        "ru": "B1–B2 (CEFR)"
+      }
     }
   ],
   "teachingSummary": ""

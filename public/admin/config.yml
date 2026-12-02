@@ -448,6 +448,7 @@
                     "chapter",
                     "preprint",
                     "monograph",
+                    "software",
                     "other"
                   ],
                   "default": "journal"
@@ -718,7 +719,7 @@
                 },
                 {
                   "name": "title",
-                  "label": "Presentation title",
+                  "label": "Presentation title (optional)",
                   "widget": "object",
                   "required": false,
                   "collapsed": false,
@@ -772,9 +773,9 @@
                 },
                 {
                   "name": "date",
-                  "label": "Date",
+                  "label": "Date (empty = regular seminar)",
                   "widget": "string",
-                  "required": true,
+                  "required": false,
                   "hint": "Format: YYYY-MM-DD (or YYYY-MM / YYYY)",
                   "pattern": [
                     "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
@@ -1798,6 +1799,12 @@
                 {
                   "name": "scopusAuthorId",
                   "label": "Scopus Author ID",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "webOfScienceId",
+                  "label": "Web of Science ResearcherID",
                   "widget": "string",
                   "required": false
                 }
@@ -3827,6 +3834,33 @@
           "file": "src/data/teaching.json",
           "format": "json",
           "fields": [
+            {
+              "name": "summary",
+              "label": "Teaching overview (shown at the top of the Teaching page)",
+              "widget": "object",
+              "required": false,
+              "collapsed": false,
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "uz",
+                  "label": "O‘zbekcha",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "ru",
+                  "label": "Русский",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
             {
               "name": "courses",
               "label": "Courses",

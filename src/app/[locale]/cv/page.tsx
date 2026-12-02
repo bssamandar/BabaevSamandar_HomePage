@@ -33,7 +33,7 @@ export default async function CvPage({ params }: LocaleParams) {
   const pubCounts = Object.entries(
     pubs.reduce<Record<string, number>>((a, p) => ({ ...a, [p.type]: (a[p.type] ?? 0) + 1 }), {}),
   );
-  const teachingSummary = tr(cv.teachingSummary, locale);
+  const teachingSummary = tr(cv.teachingSummary, locale) || tr(getTeaching().summary, locale);
 
   return (
     <>

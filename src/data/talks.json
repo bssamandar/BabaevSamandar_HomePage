@@ -1,12 +1,195 @@
 [
   {
-    "draft": true,
-    "id": "sample-talk",
+    "id": "istanbul-2025",
+    "category": "seminar",
+    "event": "Scientific seminar of the Department of Mathematics, Istanbul Ticaret University",
+    "date": "2025-11-04",
+    "venue": "Istanbul, Türkiye"
+  },
+  {
+    "id": "pisa-2017",
+    "category": "workshop",
+    "event": "Workshop of Professor Dario Andrea Bini, University of Pisa",
+    "date": "2017-11-08",
+    "venue": "Pisa, Italy"
+  },
+  {
+    "id": "kaunas-2015",
+    "category": "seminar",
+    "event": "Seminar of the Department of Information Technologies, Kaunas University of Technology",
+    "date": "2015-06-16",
+    "endDate": "2015-06-18",
+    "venue": "Kaunas, Lithuania"
+  },
+  {
+    "id": "seminar-shadimetov",
+    "category": "seminar",
+    "event": "Seminar of Professor Kh.M. Shadimetov, V.I. Romanovskiy Institute of Mathematics, Uzbekistan Academy of Sciences",
+    "venue": "Tashkent, Uzbekistan"
+  },
+  {
+    "id": "seminar-durdiev",
+    "category": "seminar",
+    "event": "Seminar of Professor D.K. Durdiev, Bukhara Branch of the V.I. Romanovskiy Institute of Mathematics",
+    "venue": "Bukhara, Uzbekistan"
+  },
+  {
+    "id": "seminar-aloev",
+    "category": "seminar",
+    "event": "Seminar of Professor R.Dj. Aloev, National University of Uzbekistan",
+    "venue": "Tashkent, Uzbekistan"
+  },
+  {
+    "id": "twms-2023",
     "category": "conference",
-    "title": "[SAMPLE] Talk title",
-    "event": "International Conference on Computational Mathematics",
-    "date": "2025-09-15",
-    "venue": "City, Country",
-    "abstract": "Sample abstract. Replace or delete."
+    "event": "VII World Congress of Turkic World Mathematicians (TWMS Congress-2023)",
+    "date": "2023-10",
+    "venue": "Turkistan, Kazakhstan"
+  },
+  {
+    "id": "khujand-2023",
+    "category": "conference",
+    "event": "International Conference",
+    "date": "2023-06",
+    "venue": "Khujand, Tajikistan"
+  },
+  {
+    "id": "alkhwarizmi-2023",
+    "category": "conference",
+    "event": "VIII International Scientific Conference “Actual Problems of Applied Mathematics and Information Technologies – Al-Khwarizmi 2023”",
+    "date": "2023"
+  },
+  {
+    "id": "nukus-2023",
+    "category": "conference",
+    "event": "International Scientific and Practical Conference “Actual Problems of Mathematical Modelling and Information Technology”",
+    "date": "2023-05-02",
+    "endDate": "2023-05-03",
+    "venue": "Nukus, Uzbekistan"
+  },
+  {
+    "id": "samarkand-2022",
+    "category": "conference",
+    "event": "International Conference on Mathematical Analysis and its Applications in Modern Mathematical Physics",
+    "date": "2022-09-23",
+    "endDate": "2022-09-24",
+    "venue": "Samarkand, Uzbekistan"
+  },
+  {
+    "id": "cmt-2022",
+    "category": "conference",
+    "event": "Uzbekistan–Malaysia International Conference “Computational Models and Technologies”",
+    "date": "2022-09-16",
+    "endDate": "2022-09-17",
+    "venue": "Tashkent, Uzbekistan"
+  },
+  {
+    "id": "bukhara-2022",
+    "category": "conference",
+    "event": "International Scientific and Practical Conference “Modern Problems of Applied Mathematics and Information Technologies”",
+    "date": "2022-05-11",
+    "endDate": "2022-05-12",
+    "venue": "Bukhara, Uzbekistan"
+  },
+  {
+    "id": "alkhwarizmi-2021",
+    "category": "conference",
+    "event": "“Modern Problems of Applied Mathematics and Information Technologies – Al-Khwarizmi 2021”",
+    "date": "2021-11-15",
+    "endDate": "2021-11-17",
+    "venue": "Fergana, Uzbekistan"
+  },
+  {
+    "id": "bukhara-de-2021",
+    "category": "conference",
+    "event": "“Differential Equations and Related Problems of Analysis”",
+    "date": "2021-11-04",
+    "endDate": "2021-11-05",
+    "venue": "Bukhara, Uzbekistan"
+  },
+  {
+    "id": "bukhara-2021",
+    "category": "conference",
+    "event": "International Scientific and Practical Conference “Modern Problems of Applied Mathematics and Information Technologies”",
+    "date": "2021-04-15",
+    "venue": "Bukhara, Uzbekistan"
+  },
+  {
+    "id": "termiz-2020",
+    "category": "conference",
+    "event": "Scientific Conference “Modern Problems of Mathematics: Problems and Solutions”",
+    "date": "2020-10-21",
+    "endDate": "2020-10-23",
+    "venue": "Termiz, Uzbekistan"
+  },
+  {
+    "id": "cmt-2020",
+    "category": "conference",
+    "event": "Uzbekistan–Malaysia International Online Scientific Conference “Computational Models and Technologies”",
+    "date": "2020-08-24",
+    "endDate": "2020-08-25",
+    "venue": "Tashkent, Uzbekistan (online)"
+  },
+  {
+    "id": "sirojiddinov-2020",
+    "category": "conference",
+    "event": "Conference dedicated to the 100th anniversary of Academician S.Kh. Sirojiddinov “Modern Problems of Applied Mathematics and Mathematics”",
+    "date": "2020-05-21",
+    "venue": "Tashkent, Uzbekistan"
+  },
+  {
+    "id": "bukhara-2020",
+    "category": "conference",
+    "event": "Scientific Conference “Modern Problems of Mathematics, Physics and Information Technologies”",
+    "date": "2020-04-15",
+    "venue": "Bukhara, Uzbekistan"
+  },
+  {
+    "id": "fergana-2020",
+    "category": "conference",
+    "event": "International Scientific Conference “Modern Problems of Differential Equations and Related Branches of Mathematics”",
+    "date": "2020-03-12",
+    "endDate": "2020-03-13",
+    "venue": "Fergana, Uzbekistan"
+  },
+  {
+    "id": "tashkent-2019",
+    "category": "conference",
+    "event": "Uzbek–Russian Scientific Conference “Non-classical Equations of Mathematical Physics and its Applications”",
+    "date": "2019-10-24",
+    "endDate": "2019-10-26",
+    "venue": "Tashkent, Uzbekistan"
+  },
+  {
+    "id": "samarkand-2019",
+    "category": "conference",
+    "event": "International Scientific Conference “Inverse and Ill-posed Problems”",
+    "date": "2019-10-02",
+    "endDate": "2019-10-04",
+    "venue": "Samarkand, Uzbekistan"
+  },
+  {
+    "id": "alkhwarizmi-2016",
+    "category": "conference",
+    "event": "Fifth International Scientific Conference “Al-Khwarizmi 2016”",
+    "date": "2016-11-09",
+    "endDate": "2016-11-10",
+    "venue": "Tashkent, Uzbekistan"
+  },
+  {
+    "id": "topology-2016",
+    "category": "conference",
+    "event": "International Scientific Conference “Problems of Modern Topology and its Applications”",
+    "date": "2016-05-05",
+    "endDate": "2016-05-06",
+    "venue": "Tashkent, Uzbekistan"
+  },
+  {
+    "id": "termiz-2016",
+    "category": "conference",
+    "event": "Young Scholars' Republican Scientific-Practical Conference",
+    "date": "2016-01-29",
+    "endDate": "2016-01-30",
+    "venue": "Termiz, Uzbekistan"
   }
 ]

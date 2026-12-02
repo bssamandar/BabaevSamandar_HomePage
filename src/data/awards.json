@@ -1,25 +1,57 @@
 [
   {
-    "id": "el-yurt-umidi",
-    "category": "scholarship",
+    "id": "el-yurt-umidi-2019",
+    "category": "fellowship",
+    "year": 2019,
     "title": {
-      "en": "El-Yurt Umidi Scholarship",
-      "uz": "«El-yurt umidi» stipendiyasi",
+      "en": "El-Yurt Umidi Foundation fellowship",
+      "uz": "«El-yurt umidi» jamg‘armasi stipendiyasi",
       "ru": "Стипендия фонда «Эл-юрт умиди»"
     },
     "organization": {
-      "en": "El-Yurt Umidi Foundation",
-      "uz": "«El-yurt umidi» jamg‘armasi",
-      "ru": "Фонд «Эл-юрт умиди»"
+      "en": "El-Yurt Umidi Foundation of Uzbekistan",
+      "uz": "O‘zbekiston «El-yurt umidi» jamg‘armasi",
+      "ru": "Фонд «Эл-юрт умиди» Республики Узбекистан"
+    },
+    "description": {
+      "en": "Fellowship for advanced studies at KAIST, Daejeon, Republic of Korea (adviser: Professor Chang-Ock Lee).",
+      "uz": "KAIST, Tejon, Koreya Respublikasida malaka oshirish uchun stipendiya (maslahatchi: professor Chang-Ok Li).",
+      "ru": "Стипендия для научной стажировки в KAIST, Тэджон, Республика Корея (руководитель: профессор Чанг-Ок Ли)."
     }
   },
   {
-    "draft": true,
-    "id": "sample-award",
-    "category": "award",
-    "year": 2025,
-    "title": "[SAMPLE] Best Paper Award",
-    "organization": "Conference name",
-    "description": "Replace with a verified award or delete this entry."
+    "id": "erasmus-2017",
+    "category": "fellowship",
+    "year": 2017,
+    "title": {
+      "en": "Erasmus+ research fellowship (3 months)",
+      "uz": "Erasmus+ ilmiy stipendiyasi (3 oy)",
+      "ru": "Исследовательская стипендия Erasmus+ (3 месяца)"
+    },
+    "organization": {
+      "en": "Erasmus+ project 2016-1-IT02-KA107-023568, University of Pisa",
+      "uz": "Erasmus+ 2016-1-IT02-KA107-023568 loyihasi, Piza universiteti",
+      "ru": "Проект Erasmus+ 2016-1-IT02-KA107-023568, Пизанский университет"
+    },
+    "description": {
+      "en": "Research fellow at the University of Pisa, Italy (adviser: Professor Dario A. Bini).",
+      "uz": "Piza universiteti, Italiyada ilmiy stajyor (maslahatchi: professor Dario A. Bini).",
+      "ru": "Научная стажировка в Пизанском университете, Италия (руководитель: профессор Дарио А. Бини)."
+    }
+  },
+  {
+    "id": "ulugbek-2009",
+    "category": "scholarship",
+    "year": 2009,
+    "title": {
+      "en": "State Scholarship named after Ulugbek",
+      "uz": "Ulug‘bek nomidagi davlat stipendiyasi",
+      "ru": "Государственная стипендия имени Улугбека"
+    },
+    "organization": {
+      "en": "Republic of Uzbekistan",
+      "uz": "O‘zbekiston Respublikasi",
+      "ru": "Республика Узбекистан"
+    }
   }
 ]

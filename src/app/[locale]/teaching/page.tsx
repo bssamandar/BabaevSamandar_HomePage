@@ -53,11 +53,16 @@ export default async function TeachingPage({ params }: LocaleParams) {
       }))
       .filter((g) => g.courses.length),
   }));
+  const summary = tr(t.summary, locale);
   const empty =
-    !t.courses.length && !t.lectureNotes.length && !t.textbooks.length && !t.resources.length;
+    !summary &&
+    !t.courses.length &&
+    !t.lectureNotes.length &&
+    !t.textbooks.length &&
+    !t.resources.length;
   return (
     <>
-      <PageHeader title={d.nav.teaching} />
+      <PageHeader title={d.nav.teaching} intro={summary ? <p>{summary}</p> : undefined} />
       {empty ? <EmptyState locale={locale} /> : null}
       <div className="max-w-3xl">
         {groups

@@ -7,6 +7,7 @@ const typeMap: Record<Publication["type"], string> = {
   monograph: "book",
   chapter: "incollection",
   preprint: "misc",
+  software: "misc",
   other: "misc",
 };
 

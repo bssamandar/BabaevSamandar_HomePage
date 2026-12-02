@@ -25,3 +25,16 @@ export async function renderMarkdown(source: string): Promise<string> {
   cache.set(source, html);
   return html;
 }
+
+/** Render a one-line text (e.g. a title with $LaTeX$) without the surrounding <p>. */
+export async function renderInline(source: string): Promise<string> {
+  if (!source.includes("$")) return escapeHtml(source);
+  return (await renderMarkdown(source))
+    .trim()
+    .replace(/^<p>/, "")
+    .replace(/<\/p>$/, "");
+}
+
+function escapeHtml(s: string) {
+  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}

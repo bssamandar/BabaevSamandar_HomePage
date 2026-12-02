@@ -20,13 +20,6 @@ const text = (name, label, extra = {}) => ({
   required: false,
   ...extra,
 });
-const md = (name, label, extra = {}) => ({
-  name,
-  label,
-  widget: "markdown",
-  required: false,
-  ...extra,
-});
 const num = (name, label, extra = {}) => ({
   name,
   label,
@@ -119,7 +112,16 @@ const timeline = (name, label) => ({
   ],
 });
 
-const pubTypes = ["journal", "conference", "book", "chapter", "preprint", "monograph", "other"];
+const pubTypes = [
+  "journal",
+  "conference",
+  "book",
+  "chapter",
+  "preprint",
+  "monograph",
+  "software",
+  "other",
+];
 const photoCats = [
   "conference",
   "research-visit",
@@ -316,9 +318,9 @@ const config = {
               "keynote",
               "organization",
             ]),
-            loc("title", "Presentation title"),
+            loc("title", "Presentation title (optional)"),
             loc("event", "Event name"),
-            date("date", "Date", { required: true }),
+            date("date", "Date (empty = regular seminar)"),
             date("endDate", "End date"),
             loc("venue", "Venue (city, country)"),
             loc("abstract", "Abstract", "text"),
@@ -427,7 +429,11 @@ const config = {
             name: "identifiers",
             label: "Identifiers",
             widget: "object",
-            fields: [str("orcid", "ORCID iD"), str("scopusAuthorId", "Scopus Author ID")],
+            fields: [
+              str("orcid", "ORCID iD"),
+              str("scopusAuthorId", "Scopus Author ID"),
+              str("webOfScienceId", "Web of Science ResearcherID"),
+            ],
           },
           {
             name: "links",
@@ -525,6 +531,7 @@ const config = {
           },
         ]),
         dataFile("teaching", "Teaching", "teaching.json", [
+          loc("summary", "Teaching overview (shown at the top of the Teaching page)", "text"),
           {
             name: "courses",
             label: "Courses",

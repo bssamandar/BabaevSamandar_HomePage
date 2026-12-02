@@ -106,6 +106,7 @@ const en = {
       chapter: "Book chapters",
       preprint: "Preprints",
       monograph: "Monographs",
+      software: "Software copyright certificates",
       other: "Other publications",
     },
   },
@@ -148,6 +149,7 @@ const en = {
       organization: "Conference organization",
     },
     slides: "Slides",
+    regular: "Regular seminar talks",
     abstract: "Abstract",
   },
   awards: {
@@ -364,6 +366,7 @@ const uz: Dictionary = {
       chapter: "Kitob boblari",
       preprint: "Preprintlar",
       monograph: "Monografiyalar",
+      software: "EHM dasturlari uchun guvohnomalar",
       other: "Boshqa nashrlar",
     },
   },
@@ -406,6 +409,7 @@ const uz: Dictionary = {
       organization: "Konferensiya tashkiloti",
     },
     slides: "Slaydlar",
+    regular: "Muntazam seminar ma’ruzalari",
     abstract: "Annotatsiya",
   },
   awards: {
@@ -620,6 +624,7 @@ const ru: Dictionary = {
       chapter: "Главы в книгах",
       preprint: "Препринты",
       monograph: "Монографии",
+      software: "Свидетельства на программы для ЭВМ",
       other: "Другие публикации",
     },
   },
@@ -662,6 +667,7 @@ const ru: Dictionary = {
       organization: "Организация конференций",
     },
     slides: "Слайды",
+    regular: "Регулярные доклады на семинарах",
     abstract: "Аннотация",
   },
   awards: {
