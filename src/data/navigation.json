@@ -1,0 +1,23 @@
+{
+  "items": [
+    { "key": "home", "href": "/" },
+    { "key": "biography", "href": "/biography" },
+    { "key": "research", "href": "/research" },
+    { "key": "publications", "href": "/publications" },
+    { "key": "teaching", "href": "/teaching" },
+    {
+      "key": "activities",
+      "children": [
+        { "key": "news", "href": "/news" },
+        { "key": "projects", "href": "/projects" },
+        { "key": "talks", "href": "/talks" },
+        { "key": "visits", "href": "/visits" },
+        { "key": "awards", "href": "/awards" },
+        { "key": "students", "href": "/students" }
+      ]
+    },
+    { "key": "photos", "href": "/photos" },
+    { "key": "cv", "href": "/cv" },
+    { "key": "contact", "href": "/contact" }
+  ]
+}

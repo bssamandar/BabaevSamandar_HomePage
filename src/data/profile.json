@@ -1,0 +1,121 @@
+{
+  "name": { "en": "Samandar Babaev", "uz": "Samandar Babaev", "ru": "Самандар Бабаев" },
+  "authorNameVariants": [
+    "Samandar Babaev",
+    "S. Babaev",
+    "Babaev S.",
+    "Babaev, S.",
+    "Babaev S",
+    "S.S. Babaev",
+    "Babaev"
+  ],
+  "degree": {
+    "en": "Ph.D. in Computational and Discrete Mathematics",
+    "uz": "Hisoblash va diskret matematika bo‘yicha falsafa doktori (PhD)",
+    "ru": "Доктор философии (PhD) по вычислительной и дискретной математике"
+  },
+  "position": { "en": "Associate Professor", "uz": "Dotsent", "ru": "Доцент" },
+  "administrativePosition": {
+    "en": "Head of the Department of Exact Sciences and Digital Technologies",
+    "uz": "Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri",
+    "ru": "Заведующий кафедрой точных наук и цифровых технологий"
+  },
+  "department": {
+    "en": "Department of Exact Sciences and Digital Technologies",
+    "uz": "Aniq fanlar va raqamli texnologiyalar kafedrasi",
+    "ru": "Кафедра точных наук и цифровых технологий"
+  },
+  "institution": {
+    "en": "Tashkent International University",
+    "uz": "Toshkent xalqaro universiteti",
+    "ru": "Ташкентский международный университет"
+  },
+  "researchField": {
+    "en": "Computational Mathematics",
+    "uz": "Hisoblash matematikasi",
+    "ru": "Вычислительная математика"
+  },
+  "photo": "",
+  "shortBio": {
+    "en": "Samandar Babaev is an Associate Professor and Head of the Department of Exact Sciences and Digital Technologies at Tashkent International University. Dr. Babaev holds a Ph.D. in Computational and Discrete Mathematics and works in computational mathematics, with interests in numerical analysis, quadrature and cubature formulas, approximation, interpolation and spline theory, numerical methods for differential and integral equations, and computed tomography. Dr. Babaev has international research experience at KAIST (Republic of Korea) and the University of Pisa (Italy), and is a recipient of the El-Yurt Umidi scholarship.",
+    "uz": "Samandar Babaev — Toshkent xalqaro universiteti dotsenti, Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri. Hisoblash va diskret matematika bo‘yicha falsafa doktori (PhD). Ilmiy faoliyati hisoblash matematikasiga bag‘ishlangan: sonli tahlil, kvadratur va kubatur formulalar, yaqinlashishlar, interpolyatsiya va splaynlar nazariyasi, differensial va integral tenglamalarni sonli yechish usullari hamda kompyuter tomografiyasi. KAIST (Koreya Respublikasi) va Piza universitetida (Italiya) xalqaro ilmiy tajriba orttirgan, «El-yurt umidi» stipendiyasi sohibi.",
+    "ru": "Самандар Бабаев — доцент, заведующий кафедрой точных наук и цифровых технологий Ташкентского международного университета, доктор философии (PhD) по вычислительной и дискретной математике. Научные интересы лежат в области вычислительной математики: численный анализ, квадратурные и кубатурные формулы, теория приближений, интерполяции и сплайнов, численные методы решения дифференциальных и интегральных уравнений, компьютерная томография. Имеет опыт международной научной работы в KAIST (Республика Корея) и Пизанском университете (Италия), стипендиат фонда «Эл-юрт умиди»."
+  },
+  "researchInterests": [
+    {
+      "en": "Computational Mathematics",
+      "uz": "Hisoblash matematikasi",
+      "ru": "Вычислительная математика"
+    },
+    { "en": "Numerical Analysis", "uz": "Sonli tahlil", "ru": "Численный анализ" },
+    {
+      "en": "Quadrature and Cubature Formulas",
+      "uz": "Kvadratur va kubatur formulalar",
+      "ru": "Квадратурные и кубатурные формулы"
+    },
+    {
+      "en": "Approximation Theory",
+      "uz": "Yaqinlashishlar nazariyasi",
+      "ru": "Теория приближений"
+    },
+    {
+      "en": "Interpolation Theory",
+      "uz": "Interpolyatsiya nazariyasi",
+      "ru": "Теория интерполяции"
+    },
+    { "en": "Spline Theory", "uz": "Splaynlar nazariyasi", "ru": "Теория сплайнов" },
+    {
+      "en": "Numerical Solutions of Differential Equations",
+      "uz": "Differensial tenglamalarni sonli yechish",
+      "ru": "Численное решение дифференциальных уравнений"
+    },
+    {
+      "en": "Numerical Solutions of Integral Equations",
+      "uz": "Integral tenglamalarni sonli yechish",
+      "ru": "Численное решение интегральных уравнений"
+    },
+    {
+      "en": "Computed Tomography",
+      "uz": "Kompyuter tomografiyasi",
+      "ru": "Компьютерная томография"
+    }
+  ],
+  "highlights": [
+    {
+      "en": "International research experience at KAIST and the University of Pisa",
+      "uz": "KAIST va Piza universitetida xalqaro ilmiy tajriba",
+      "ru": "Опыт научной работы в KAIST и Пизанском университете"
+    },
+    {
+      "en": "El-Yurt Umidi scholarship recipient",
+      "uz": "«El-yurt umidi» stipendiyasi sohibi",
+      "ru": "Стипендиат фонда «Эл-юрт умиди»"
+    }
+  ],
+  "identifiers": { "orcid": "0000-0002-1511-0945", "scopusAuthorId": "57214047589" },
+  "links": {
+    "googleScholar": "",
+    "orcid": "https://orcid.org/0000-0002-1511-0945",
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57214047589",
+    "webOfScience": "",
+    "researchGate": "",
+    "github": "",
+    "university": "",
+    "email": ""
+  },
+  "contact": {
+    "email": "",
+    "office": "",
+    "university": {
+      "en": "Tashkent International University",
+      "uz": "Toshkent xalqaro universiteti",
+      "ru": "Ташкентский международный университет"
+    },
+    "department": {
+      "en": "Department of Exact Sciences and Digital Technologies",
+      "uz": "Aniq fanlar va raqamli texnologiyalar kafedrasi",
+      "ru": "Кафедра точных наук и цифровых технологий"
+    },
+    "address": ""
+  }
+}

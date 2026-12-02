@@ -1,0 +1,14 @@
+[
+  {
+    "draft": true,
+    "id": "sample-news",
+    "date": "2026-11-01",
+    "category": "publication",
+    "text": {
+      "en": "[SAMPLE] A new paper has been accepted.",
+      "uz": "[NAMUNA] Yangi maqola qabul qilindi.",
+      "ru": "[ОБРАЗЕЦ] Новая статья принята к публикации."
+    },
+    "publication": "sample-2025-journal"
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "overview": {
+    "en": "Research is in **computational mathematics**, centred on the construction and analysis of numerical methods. Main themes are optimal quadrature and cubature formulas, approximation, interpolation and spline methods, numerical solution of differential and integral equations, and their applications, including image reconstruction in computed tomography.",
+    "uz": "Ilmiy tadqiqotlar **hisoblash matematikasi** sohasida olib boriladi va sonli usullarni qurish hamda tahlil qilishga qaratilgan. Asosiy yo‘nalishlar: optimal kvadratur va kubatur formulalar, yaqinlashish, interpolyatsiya va splayn usullari, differensial va integral tenglamalarni sonli yechish hamda ularning tatbiqlari, jumladan kompyuter tomografiyasida tasvirni tiklash.",
+    "ru": "Научные исследования ведутся в области **вычислительной математики** и посвящены построению и анализу численных методов. Основные темы: оптимальные квадратурные и кубатурные формулы, методы приближения, интерполяции и сплайнов, численное решение дифференциальных и интегральных уравнений и их приложения, в том числе реконструкция изображений в компьютерной томографии."
+  },
+  "directions": [
+    {
+      "id": "quadrature-cubature",
+      "title": {
+        "en": "Optimal quadrature and cubature formulas",
+        "uz": "Optimal kvadratur va kubatur formulalar",
+        "ru": "Оптимальные квадратурные и кубатурные формулы"
+      },
+      "summary": {
+        "en": "Construction of quadrature and cubature formulas that are optimal in a given function space, and analysis of their error.",
+        "uz": "Berilgan funksional fazoda optimal bo‘lgan kvadratur va kubatur formulalarni qurish va ularning xatoligini tahlil qilish.",
+        "ru": "Построение квадратурных и кубатурных формул, оптимальных в заданном функциональном пространстве, и анализ их погрешности."
+      },
+      "body": {
+        "en": "A quadrature formula approximates a weighted integral by a finite sum,\n\n$$\n\\int_0^1 \\varphi(x)\\,f(x)\\,dx \\approx \\sum_{\\beta=0}^{N} C_\\beta\\, f(x_\\beta).\n$$\n\nIts error is described by the functional $\\ell(x) = \\varphi(x)\\,\\chi_{[0,1]}(x) - \\sum_{\\beta} C_\\beta\\, \\delta(x - x_\\beta)$, and the formula is called *optimal* in a Hilbert space $H$ when the norm $\\|\\ell\\|_{H^*}$ is minimal with respect to the coefficients $C_\\beta$ (and, possibly, the nodes $x_\\beta$). Multidimensional analogues are cubature formulas.",
+        "uz": "Kvadratur formula vaznli integralni chekli yig‘indi bilan taqribiy hisoblaydi:\n\n$$\n\\int_0^1 \\varphi(x)\\,f(x)\\,dx \\approx \\sum_{\\beta=0}^{N} C_\\beta\\, f(x_\\beta).\n$$\n\nUning xatoligi $\\ell(x) = \\varphi(x)\\,\\chi_{[0,1]}(x) - \\sum_{\\beta} C_\\beta\\, \\delta(x - x_\\beta)$ funksional bilan ifodalanadi. Agar $\\|\\ell\\|_{H^*}$ norma $C_\\beta$ koeffitsiyentlar (va, ehtimol, $x_\\beta$ tugunlar) bo‘yicha minimal bo‘lsa, formula $H$ Gilbert fazosida *optimal* deyiladi. Ko‘p o‘lchovli analoglari — kubatur formulalar.",
+        "ru": "Квадратурная формула приближает интеграл с весом конечной суммой:\n\n$$\n\\int_0^1 \\varphi(x)\\,f(x)\\,dx \\approx \\sum_{\\beta=0}^{N} C_\\beta\\, f(x_\\beta).\n$$\n\nЕё погрешность описывается функционалом $\\ell(x) = \\varphi(x)\\,\\chi_{[0,1]}(x) - \\sum_{\\beta} C_\\beta\\, \\delta(x - x_\\beta)$; формула называется *оптимальной* в гильбертовом пространстве $H$, если норма $\\|\\ell\\|_{H^*}$ минимальна по коэффициентам $C_\\beta$ (и, возможно, по узлам $x_\\beta$). Многомерные аналоги — кубатурные формулы."
+      },
+      "keywords": ["quadrature", "cubature", "error functional", "Hilbert spaces"]
+    },
+    {
+      "id": "approximation-splines",
+      "title": {
+        "en": "Approximation, interpolation and spline theory",
+        "uz": "Yaqinlashish, interpolyatsiya va splaynlar nazariyasi",
+        "ru": "Теория приближений, интерполяции и сплайнов"
+      },
+      "summary": {
+        "en": "Interpolation and approximation of functions by splines that minimise a natural energy functional.",
+        "uz": "Funksiyalarni tabiiy energiya funksionalini minimallashtiruvchi splaynlar yordamida interpolyatsiyalash va yaqinlashtirish.",
+        "ru": "Интерполяция и приближение функций сплайнами, минимизирующими естественный энергетический функционал."
+      },
+      "body": {
+        "en": "A classical example is the interpolation spline that, among all functions with $s(x_\\beta) = f(x_\\beta)$, minimises\n\n$$\n\\int_a^b \\big(s^{(m)}(x)\\big)^2\\,dx .\n$$\n\nSuch variational characterisations connect spline interpolation with optimal quadrature formulas in the same function spaces.",
+        "uz": "Klassik misol — $s(x_\\beta) = f(x_\\beta)$ shartni qanoatlantiruvchi barcha funksiyalar orasida\n\n$$\n\\int_a^b \\big(s^{(m)}(x)\\big)^2\\,dx\n$$\n\nni minimallashtiruvchi interpolyatsion splayn. Bunday variatsion tavsiflar splayn interpolyatsiyasini o‘sha fazolardagi optimal kvadratur formulalar bilan bog‘laydi.",
+        "ru": "Классический пример — интерполяционный сплайн, который среди всех функций с $s(x_\\beta) = f(x_\\beta)$ минимизирует\n\n$$\n\\int_a^b \\big(s^{(m)}(x)\\big)^2\\,dx .\n$$\n\nТакие вариационные характеристики связывают сплайн-интерполяцию с оптимальными квадратурными формулами в тех же пространствах."
+      },
+      "keywords": ["splines", "interpolation", "approximation"]
+    },
+    {
+      "id": "differential-integral-equations",
+      "title": {
+        "en": "Numerical solution of differential and integral equations",
+        "uz": "Differensial va integral tenglamalarni sonli yechish",
+        "ru": "Численное решение дифференциальных и интегральных уравнений"
+      },
+      "summary": {
+        "en": "Numerical methods for differential equations and for integral equations such as Fredholm and Volterra equations.",
+        "uz": "Differensial tenglamalar hamda Fredgolm va Volterra kabi integral tenglamalar uchun sonli usullar.",
+        "ru": "Численные методы для дифференциальных уравнений и интегральных уравнений типа Фредгольма и Вольтерры."
+      },
+      "body": {
+        "en": "A typical model problem is the Fredholm integral equation of the second kind,\n\n$$\nu(x) - \\lambda \\int_a^b K(x,t)\\,u(t)\\,dt = f(x),\n$$\n\nwhere quadrature formulas are used to discretise the integral operator.",
+        "uz": "Tipik model masala — ikkinchi tur Fredgolm integral tenglamasi:\n\n$$\nu(x) - \\lambda \\int_a^b K(x,t)\\,u(t)\\,dt = f(x),\n$$\n\nbu yerda integral operatorni diskretlashtirish uchun kvadratur formulalardan foydalaniladi.",
+        "ru": "Типичная модельная задача — интегральное уравнение Фредгольма второго рода\n\n$$\nu(x) - \\lambda \\int_a^b K(x,t)\\,u(t)\\,dt = f(x),\n$$\n\nв котором для дискретизации интегрального оператора применяются квадратурные формулы."
+      },
+      "keywords": ["integral equations", "differential equations", "discretisation"]
+    },
+    {
+      "id": "computed-tomography",
+      "title": {
+        "en": "Computed tomography",
+        "uz": "Kompyuter tomografiyasi",
+        "ru": "Компьютерная томография"
+      },
+      "summary": {
+        "en": "Mathematical and numerical aspects of image reconstruction from projection data.",
+        "uz": "Proyeksiya ma’lumotlari asosida tasvirni tiklashning matematik va sonli jihatlari.",
+        "ru": "Математические и численные аспекты реконструкции изображений по проекционным данным."
+      },
+      "body": {
+        "en": "Reconstruction in computed tomography is based on inverting the Radon transform\n\n$$\nRf(\\theta, s) = \\int_{x\\cdot\\theta = s} f(x)\\,dx,\n$$\n\nwhose numerical inversion relies on accurate quadrature and interpolation.",
+        "uz": "Kompyuter tomografiyasida tasvirni tiklash Radon almashtirishini teskarilashga asoslanadi:\n\n$$\nRf(\\theta, s) = \\int_{x\\cdot\\theta = s} f(x)\\,dx,\n$$\n\nuni sonli teskarilash aniq kvadratur va interpolyatsiya usullariga tayanadi.",
+        "ru": "Реконструкция в компьютерной томографии основана на обращении преобразования Радона\n\n$$\nRf(\\theta, s) = \\int_{x\\cdot\\theta = s} f(x)\\,dx,\n$$\n\nчисленное обращение которого опирается на точные квадратурные и интерполяционные методы."
+      },
+      "keywords": ["Radon transform", "image reconstruction"]
+    }
+  ],
+  "completed": [],
+  "methodology": "",
+  "collaborations": {
+    "en": "International research experience at **KAIST** (Daejeon, Republic of Korea) and the **University of Pisa** (Italy). See [Academic Visits](../visits/) for details.",
+    "uz": "**KAIST** (Tejon, Koreya Respublikasi) va **Piza universiteti** (Italiya)da xalqaro ilmiy tajriba. Batafsil: [Ilmiy safarlar](../visits/).",
+    "ru": "Опыт научной работы в **KAIST** (Тэджон, Республика Корея) и **Пизанском университете** (Италия). Подробнее: [Научные визиты](../visits/)."
+  },
+  "openProblems": [
+    {
+      "draft": true,
+      "title": "[SAMPLE] Open problem title",
+      "description": "Short description of an open research problem. Replace or delete."
+    }
+  ],
+  "studentTopics": [
+    {
+      "draft": true,
+      "level": "phd",
+      "title": "[SAMPLE] Ph.D. topic",
+      "description": "Replace with a real topic or delete."
+    },
+    {
+      "draft": true,
+      "level": "masters",
+      "title": "[SAMPLE] Master's topic",
+      "description": "Replace with a real topic or delete."
+    }
+  ]
+}

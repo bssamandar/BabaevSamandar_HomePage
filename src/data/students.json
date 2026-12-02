@@ -1,0 +1,18 @@
+{
+  "opportunities": {
+    "en": "Motivated students interested in numerical analysis, quadrature and cubature formulas, splines, or computed tomography are welcome to get in touch to discuss possible thesis topics.",
+    "uz": "Sonli tahlil, kvadratur va kubatur formulalar, splaynlar yoki kompyuter tomografiyasiga qiziquvchi talabalar dissertatsiya mavzularini muhokama qilish uchun bog‘lanishlari mumkin.",
+    "ru": "Студенты, интересующиеся численным анализом, квадратурными и кубатурными формулами, сплайнами или компьютерной томографией, могут связаться для обсуждения возможных тем диссертаций."
+  },
+  "students": [
+    {
+      "draft": true,
+      "name": "[SAMPLE] Student Name",
+      "category": "masters",
+      "status": "current",
+      "program": "M.Sc. Applied Mathematics",
+      "topic": "Sample topic",
+      "period": "2025–"
+    }
+  ]
+}

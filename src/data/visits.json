@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kaist",
+    "type": "visit",
+    "host": "KAIST — Korea Advanced Institute of Science and Technology",
+    "country": { "en": "Republic of Korea", "uz": "Koreya Respublikasi", "ru": "Республика Корея" },
+    "city": { "en": "Daejeon", "uz": "Tejon", "ru": "Тэджон" },
+    "purpose": {
+      "en": "International research experience",
+      "uz": "Xalqaro ilmiy tajriba",
+      "ru": "Международная научная работа"
+    },
+    "url": "https://www.kaist.ac.kr/en/"
+  },
+  {
+    "id": "university-of-pisa",
+    "type": "visit",
+    "host": {
+      "en": "University of Pisa",
+      "uz": "Piza universiteti",
+      "ru": "Пизанский университет"
+    },
+    "country": { "en": "Italy", "uz": "Italiya", "ru": "Италия" },
+    "city": { "en": "Pisa", "uz": "Piza", "ru": "Пиза" },
+    "purpose": {
+      "en": "International research experience",
+      "uz": "Xalqaro ilmiy tajriba",
+      "ru": "Международная научная работа"
+    },
+    "url": "https://www.unipi.it/en/"
+  }
+]

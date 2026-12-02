@@ -1,0 +1,46 @@
+[
+  {
+    "draft": true,
+    "id": "sample-2025-journal",
+    "type": "journal",
+    "title": "[SAMPLE] Optimal quadrature formulas in a Hilbert space",
+    "authors": ["A. Coauthor", "S. Babaev"],
+    "year": 2025,
+    "venue": "Journal Name",
+    "publisher": "Publisher",
+    "volume": "12",
+    "issue": "3",
+    "pages": "1–20",
+    "doi": "10.0000/sample.2025.001",
+    "abstract": "Sample abstract used only to preview the layout. Replace this entry with a real publication or delete it.",
+    "keywords": ["quadrature", "Hilbert space"],
+    "topics": ["quadrature-cubature"],
+    "selected": true,
+    "indexing": ["Scopus"]
+  },
+  {
+    "draft": true,
+    "id": "sample-2024-conference",
+    "type": "conference",
+    "title": "[SAMPLE] Spline interpolation for integral equations",
+    "authors": ["S. Babaev", "B. Coauthor"],
+    "year": 2024,
+    "venue": "Proceedings of a Sample Conference",
+    "pages": "45–52",
+    "keywords": ["splines", "integral equations"],
+    "topics": ["approximation-splines", "differential-integral-equations"]
+  },
+  {
+    "draft": true,
+    "id": "sample-2023-preprint",
+    "type": "preprint",
+    "title": "[SAMPLE] Numerical aspects of tomographic reconstruction",
+    "authors": ["S. Babaev"],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/",
+    "abstract": "Sample abstract with mathematics: the Radon transform $Rf$.",
+    "keywords": ["tomography"],
+    "topics": ["computed-tomography"]
+  }
+]

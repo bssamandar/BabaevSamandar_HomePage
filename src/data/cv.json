@@ -1,0 +1,28 @@
+{
+  "skills": [],
+  "languages": [
+    {
+      "draft": true,
+      "language": {
+        "en": "Uzbek",
+        "uz": "O‘zbek tili",
+        "ru": "Узбекский"
+      },
+      "level": {
+        "en": "Native",
+        "uz": "Ona tili",
+        "ru": "Родной"
+      }
+    },
+    {
+      "draft": true,
+      "language": {
+        "en": "English",
+        "uz": "Ingliz tili",
+        "ru": "Английский"
+      },
+      "level": "Sample level"
+    }
+  ],
+  "teachingSummary": ""
+}

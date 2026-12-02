@@ -1,0 +1,101 @@
+{
+  "summary": {
+    "en": "Samandar Babaev is a researcher in computational mathematics and an Associate Professor at Tashkent International University, where Dr. Babaev also heads the Department of Exact Sciences and Digital Technologies. Research work focuses on numerical analysis, in particular quadrature and cubature formulas, approximation, interpolation and spline theory, numerical methods for differential and integral equations, and mathematical problems of computed tomography.\n\nDr. Babaev holds a Ph.D. in Computational and Discrete Mathematics and has international research experience at KAIST (Korea Advanced Institute of Science and Technology) and the University of Pisa. Dr. Babaev is a recipient of the El-Yurt Umidi scholarship.",
+    "uz": "Samandar Babaev — hisoblash matematikasi sohasidagi tadqiqotchi, Toshkent xalqaro universiteti dotsenti va Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri. Ilmiy ishlari sonli tahlilga, xususan kvadratur va kubatur formulalar, yaqinlashishlar, interpolyatsiya va splaynlar nazariyasi, differensial va integral tenglamalarni sonli yechish usullari hamda kompyuter tomografiyasining matematik masalalariga qaratilgan.\n\nHisoblash va diskret matematika bo‘yicha falsafa doktori (PhD). KAIST (Koreya ilg‘or fan va texnologiyalar instituti) va Piza universitetida xalqaro ilmiy tajriba orttirgan, «El-yurt umidi» stipendiyasi sohibi.",
+    "ru": "Самандар Бабаев — исследователь в области вычислительной математики, доцент Ташкентского международного университета и заведующий кафедрой точных наук и цифровых технологий. Научная работа посвящена численному анализу, в частности квадратурным и кубатурным формулам, теории приближений, интерполяции и сплайнов, численным методам решения дифференциальных и интегральных уравнений, а также математическим задачам компьютерной томографии.\n\nДоктор философии (PhD) по вычислительной и дискретной математике. Имеет опыт международной научной работы в KAIST (Корейский передовой институт науки и технологий) и Пизанском университете; стипендиат фонда «Эл-юрт умиди»."
+  },
+  "education": [
+    {
+      "title": {
+        "en": "Ph.D. in Computational and Discrete Mathematics",
+        "uz": "Hisoblash va diskret matematika bo‘yicha falsafa doktori (PhD)",
+        "ru": "Доктор философии (PhD) по вычислительной и дискретной математике"
+      }
+    },
+    {
+      "draft": true,
+      "period": "20XX – 20XX",
+      "title": "[SAMPLE] M.Sc. in Applied Mathematics",
+      "organization": "University name",
+      "description": "Replace with verified degree details or delete this entry."
+    }
+  ],
+  "appointments": [
+    {
+      "title": {
+        "en": "Head of the Department of Exact Sciences and Digital Technologies",
+        "uz": "Aniq fanlar va raqamli texnologiyalar kafedrasi mudiri",
+        "ru": "Заведующий кафедрой точных наук и цифровых технологий"
+      },
+      "organization": {
+        "en": "Tashkent International University",
+        "uz": "Toshkent xalqaro universiteti",
+        "ru": "Ташкентский международный университет"
+      },
+      "location": {
+        "en": "Tashkent, Uzbekistan",
+        "uz": "Toshkent, O‘zbekiston",
+        "ru": "Ташкент, Узбекистан"
+      }
+    },
+    {
+      "title": { "en": "Associate Professor", "uz": "Dotsent", "ru": "Доцент" },
+      "organization": {
+        "en": "Tashkent International University",
+        "uz": "Toshkent xalqaro universiteti",
+        "ru": "Ташкентский международный университет"
+      },
+      "location": {
+        "en": "Tashkent, Uzbekistan",
+        "uz": "Toshkent, O‘zbekiston",
+        "ru": "Ташкент, Узбекистан"
+      }
+    }
+  ],
+  "researchExperience": [
+    {
+      "title": {
+        "en": "International research experience",
+        "uz": "Xalqaro ilmiy tajriba",
+        "ru": "Международная научная работа"
+      },
+      "organization": "KAIST — Korea Advanced Institute of Science and Technology",
+      "location": {
+        "en": "Daejeon, Republic of Korea",
+        "uz": "Tejon, Koreya Respublikasi",
+        "ru": "Тэджон, Республика Корея"
+      }
+    },
+    {
+      "title": {
+        "en": "International research experience",
+        "uz": "Xalqaro ilmiy tajriba",
+        "ru": "Международная научная работа"
+      },
+      "organization": {
+        "en": "University of Pisa",
+        "uz": "Piza universiteti",
+        "ru": "Пизанский университет"
+      },
+      "location": { "en": "Pisa, Italy", "uz": "Piza, Italiya", "ru": "Пиза, Италия" }
+    }
+  ],
+  "collaborations": [],
+  "visitingPositions": [],
+  "memberships": [
+    {
+      "draft": true,
+      "period": "20XX – present",
+      "title": "[SAMPLE] Member",
+      "organization": "Professional society name"
+    }
+  ],
+  "service": [
+    {
+      "draft": true,
+      "period": "20XX – present",
+      "title": "[SAMPLE] Reviewer",
+      "organization": "Journal name"
+    }
+  ]
+}

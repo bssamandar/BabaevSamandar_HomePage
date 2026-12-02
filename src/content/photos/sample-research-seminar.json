@@ -1,0 +1,51 @@
+{
+  "draft": true,
+  "id": "sample-research-seminar",
+  "slug": "sample-research-seminar",
+  "year": 2025,
+  "date": "2025-05-15",
+  "title": {
+    "en": "[SAMPLE] International Research Seminar",
+    "uz": "[NAMUNA] Xalqaro ilmiy seminar",
+    "ru": "[ОБРАЗЕЦ] Международный научный семинар"
+  },
+  "category": "workshop-seminar",
+  "location": "Tashkent, Uzbekistan",
+  "institution": "Tashkent International University",
+  "description": {
+    "en": "Sample event used only to preview the photo archive. Replace with a real event or delete this file.",
+    "uz": "Fotoarxivni ko‘rish uchun namunaviy tadbir. Haqiqiy tadbir bilan almashtiring yoki ushbu faylni o‘chiring.",
+    "ru": "Пример события для предварительного просмотра фотоархива. Замените реальным событием или удалите файл."
+  },
+  "cover": "/photos/_samples/2025/sample-research-seminar/cover.webp",
+  "images": [
+    {
+      "src": "/photos/_samples/2025/sample-research-seminar/photo-01.webp",
+      "alt": "Sample placeholder image 1",
+      "caption": {
+        "en": "Sample caption 1",
+        "uz": "Namunaviy izoh 1",
+        "ru": "Пример подписи 1"
+      }
+    },
+    {
+      "src": "/photos/_samples/2025/sample-research-seminar/photo-02.webp",
+      "alt": "Sample placeholder image 2",
+      "caption": {
+        "en": "Sample caption 2",
+        "uz": "Namunaviy izoh 2",
+        "ru": "Пример подписи 2"
+      }
+    },
+    {
+      "src": "/photos/_samples/2025/sample-research-seminar/photo-03.webp",
+      "alt": "Sample placeholder image 3",
+      "caption": {
+        "en": "Sample caption 3",
+        "uz": "Namunaviy izoh 3",
+        "ru": "Пример подписи 3"
+      }
+    }
+  ],
+  "links": []
+}

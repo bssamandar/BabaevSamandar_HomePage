@@ -1,0 +1,32 @@
+{
+  "courses": [
+    {
+      "draft": true,
+      "id": "sample-numerical-analysis",
+      "title": {
+        "en": "[SAMPLE] Numerical Analysis",
+        "uz": "[NAMUNA] Sonli tahlil",
+        "ru": "[ОБРАЗЕЦ] Численный анализ"
+      },
+      "code": "MATH-000",
+      "level": "undergraduate",
+      "status": "current",
+      "academicYear": "2026–2027",
+      "semester": {
+        "en": "Fall",
+        "uz": "Kuzgi",
+        "ru": "Осенний"
+      },
+      "description": "Sample course used to preview the layout. Replace or delete.",
+      "materials": [
+        {
+          "label": "Lecture 1 (PDF)",
+          "url": "https://example.org/"
+        }
+      ]
+    }
+  ],
+  "lectureNotes": [],
+  "textbooks": [],
+  "resources": []
+}

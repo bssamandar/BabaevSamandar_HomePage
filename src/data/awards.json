@@ -1,0 +1,25 @@
+[
+  {
+    "id": "el-yurt-umidi",
+    "category": "scholarship",
+    "title": {
+      "en": "El-Yurt Umidi Scholarship",
+      "uz": "«El-yurt umidi» stipendiyasi",
+      "ru": "Стипендия фонда «Эл-юрт умиди»"
+    },
+    "organization": {
+      "en": "El-Yurt Umidi Foundation",
+      "uz": "«El-yurt umidi» jamg‘armasi",
+      "ru": "Фонд «Эл-юрт умиди»"
+    }
+  },
+  {
+    "draft": true,
+    "id": "sample-award",
+    "category": "award",
+    "year": 2025,
+    "title": "[SAMPLE] Best Paper Award",
+    "organization": "Conference name",
+    "description": "Replace with a verified award or delete this entry."
+  }
+]

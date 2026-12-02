@@ -1,0 +1,15 @@
+[
+  {
+    "draft": true,
+    "id": "sample-project",
+    "status": "ongoing",
+    "title": "[SAMPLE] Research project title",
+    "description": "Sample project. Replace or delete.",
+    "funder": "Funding organization",
+    "grantNumber": "XX-0000",
+    "pi": "S. Babaev",
+    "members": ["S. Babaev"],
+    "start": "2025-01",
+    "end": "2027-12"
+  }
+]

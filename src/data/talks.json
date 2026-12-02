@@ -1,0 +1,12 @@
+[
+  {
+    "draft": true,
+    "id": "sample-talk",
+    "category": "conference",
+    "title": "[SAMPLE] Talk title",
+    "event": "International Conference on Computational Mathematics",
+    "date": "2025-09-15",
+    "venue": "City, Country",
+    "abstract": "Sample abstract. Replace or delete."
+  }
+]
