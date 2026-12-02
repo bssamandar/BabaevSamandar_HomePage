@@ -2,7 +2,7 @@
   "siteUrl": "https://bssamandar.github.io",
   "defaultLocale": "en",
   "locales": ["en", "uz", "ru"],
-  "cvPdf": "",
+  "cvPdf": "/documents/Babaev_Samandar_CV.pdf",
   "lastUpdated": "2026-12-02",
   "homepageNewsCount": 5,
   "cms": { "repo": "bssamandar/BabaevSamandar_HomePage", "branch": "main" }
