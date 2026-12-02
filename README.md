@@ -111,9 +111,11 @@ short “being updated” note.
 GitHub Pages is free for **public** repositories (private repositories need a paid plan).
 
 1. Repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-2. **Settings → Secrets and variables → Actions → Variables → New variable**:
-   `ENABLE_GITHUB_PAGES` = `true`. (Optional: `SITE_URL` for a custom domain.)
-3. Push to `main` (or run the _Deploy to GitHub Pages_ workflow manually).
+2. Push to `main` (or run the _Deploy to GitHub Pages_ workflow manually from the _Actions_ tab).
+   Optional repository variables: `SITE_URL` for a custom domain; `DISABLE_GITHUB_PAGES` = `true`
+   turns the Pages deployment off (e.g. if you switch to Vercel).
+
+This repository is served at <https://bssamandar.github.io/BabaevSamandar_HomePage/>.
 
 The workflow sets the base path automatically: empty for a user site
 (`<user>.github.io`), `/<repo>` for a project site (`<user>.github.io/<repo>`).
