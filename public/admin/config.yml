@@ -5,6 +5,9 @@
     "name": "github",
     "repo": "bssamandar/BabaevSamandar_HomePage",
     "branch": "main",
+    "auth_methods": [
+      "token"
+    ],
     "commit_messages": {
       "create": "Content: create {{collection}} “{{slug}}”",
       "update": "Content: update {{collection}} “{{slug}}”",

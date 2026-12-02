@@ -150,6 +150,8 @@ const config = {
     name: "github",
     repo: site.cms.repo,
     branch: site.cms.branch,
+    // Sign in with a GitHub access token (OAuth would need a separate auth server).
+    auth_methods: ["token"],
     commit_messages: {
       create: "Content: create {{collection}} “{{slug}}”",
       update: "Content: update {{collection}} “{{slug}}”",
