@@ -1,11 +1,15 @@
 {
   "draft": false,
   "slug": "barcelona",
-  "id": "",
+  "id": "barcelona",
   "year": 2017,
   "date": "2017-11-11",
   "endDate": "",
-  "title": null,
+  "title": {
+    "en": "Copa del Rey: FC Barcelona vs Real Murcia",
+    "uz": "Ispaniya kubogi: Barselona — Real Mursiya",
+    "ru": "Кубок Испании: «Барселона» — «Реал Мурсия»"
+  },
   "location": {
     "en": "Barcelona",
     "uz": "Barcelona",
@@ -23,7 +27,11 @@
   "images": [
     {
       "src": "/photos/uploads/Barselona.webp",
-      "alt": null,
+      "alt": {
+        "en": "At the Copa del Rey match between FC Barcelona and Real Murcia",
+        "uz": "Barselona va Real Mursiya o‘rtasidagi Ispaniya kubogi o‘yinida",
+        "ru": "На матче Кубка Испании «Барселона» — «Реал Мурсия»"
+      },
       "caption": null
     }
   ],

@@ -111,7 +111,7 @@
           "name": "title",
           "label": "Title",
           "widget": "object",
-          "required": false,
+          "required": true,
           "collapsed": false,
           "fields": [
             {
@@ -371,14 +371,14 @@
               "name": "label",
               "label": "Label",
               "widget": "object",
-              "required": false,
+              "required": true,
               "collapsed": false,
               "fields": [
                 {
                   "name": "en",
                   "label": "English",
                   "widget": "string",
-                  "required": false
+                  "required": true
                 },
                 {
                   "name": "uz",
@@ -396,9 +396,9 @@
             },
             {
               "name": "url",
-              "label": "URL or file path (e.g. /documents/teaching/notes.pdf)",
+              "label": "Web address (https://…) or file path",
               "widget": "string",
-              "required": false
+              "required": true
             }
           ]
         }
@@ -627,7 +627,7 @@
                   "name": "text",
                   "label": "Text",
                   "widget": "object",
-                  "required": false,
+                  "required": true,
                   "collapsed": false,
                   "fields": [
                     {
@@ -4011,14 +4011,14 @@
                       "name": "label",
                       "label": "Label",
                       "widget": "object",
-                      "required": false,
+                      "required": true,
                       "collapsed": false,
                       "fields": [
                         {
                           "name": "en",
                           "label": "English",
                           "widget": "string",
-                          "required": false
+                          "required": true
                         },
                         {
                           "name": "uz",
@@ -4036,9 +4036,11 @@
                     },
                     {
                       "name": "url",
-                      "label": "URL or file path (e.g. /documents/teaching/notes.pdf)",
-                      "widget": "string",
-                      "required": false
+                      "label": "File (upload a PDF)",
+                      "widget": "file",
+                      "required": true,
+                      "media_folder": "/public/documents/teaching",
+                      "public_folder": "/documents/teaching"
                     }
                   ]
                 },
@@ -4053,14 +4055,14 @@
                       "name": "label",
                       "label": "Label",
                       "widget": "object",
-                      "required": false,
+                      "required": true,
                       "collapsed": false,
                       "fields": [
                         {
                           "name": "en",
                           "label": "English",
                           "widget": "string",
-                          "required": false
+                          "required": true
                         },
                         {
                           "name": "uz",
@@ -4078,9 +4080,9 @@
                     },
                     {
                       "name": "url",
-                      "label": "URL or file path (e.g. /documents/teaching/notes.pdf)",
+                      "label": "Web address (https://…) or file path",
                       "widget": "string",
-                      "required": false
+                      "required": true
                     }
                   ]
                 }

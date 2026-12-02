@@ -72,7 +72,9 @@ const loc = (name, label, kind = "string", { requiredEn = false, ...extra } = {}
   name,
   label,
   widget: "object",
-  required: false,
+  // An object with a required English text must itself be required, otherwise the
+  // editor can save it as empty (null).
+  required: requiredEn,
   collapsed: false,
   ...extra,
   fields: [
@@ -85,15 +87,18 @@ const loc = (name, label, kind = "string", { requiredEn = false, ...extra } = {}
       : f,
   ),
 });
-const linkList = (name, label) => ({
+const linkList = (name, label, upload = false) => ({
   name,
   label,
   widget: "list",
   required: false,
   summary: "{{fields.url}}",
   fields: [
-    loc("label", "Label"),
-    str("url", "URL or file path (e.g. /documents/teaching/notes.pdf)"),
+    loc("label", "Label", "string", { requiredEn: true }),
+    upload
+      ? // Upload the PDF here so the link always points to an existing file.
+        file("url", "File (upload a PDF)", "/public/documents/teaching", { required: true })
+      : str("url", "Web address (https://…) or file path", { required: true }),
   ],
 });
 const timeline = (name, label) => ({
@@ -549,7 +554,7 @@ const config = {
               loc("semester", "Semester"),
               loc("description", "Description", "text"),
               file("syllabus", "Syllabus (PDF)", "/public/documents/teaching"),
-              linkList("materials", "Lecture materials"),
+              linkList("materials", "Lecture materials", true),
               linkList("links", "Other links"),
             ],
           },
