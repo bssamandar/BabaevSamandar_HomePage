@@ -1,7 +1,7 @@
 {
   "name": {
     "en": "Samandar Babaev",
-    "uz": "Samandar Babaev",
+    "uz": "Samandar Babayev",
     "ru": "Самандар Бабаев"
   },
   "authorNameVariants": [
@@ -131,7 +131,7 @@
   },
   "contact": {
     "email": "samandar.babayev@tiumail.uz",
-    "office": "",
+    "office": null,
     "university": {
       "en": "Tashkent International University",
       "uz": "Toshkent xalqaro universiteti",
@@ -142,6 +142,6 @@
       "uz": "Aniq fanlar va raqamli texnologiyalar kafedrasi",
       "ru": "Кафедра точных наук и цифровых технологий"
     },
-    "address": ""
+    "address": null
   }
 }
