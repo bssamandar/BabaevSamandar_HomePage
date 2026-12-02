@@ -3,7 +3,7 @@
 {
   "backend": {
     "name": "github",
-    "repo": "bssamandar/bssamandar.github.io",
+    "repo": "bssamandar/BabaevSamandar_HomePage",
     "branch": "main",
     "commit_messages": {
       "create": "Content: create {{collection}} “{{slug}}”",
