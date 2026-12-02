@@ -29,7 +29,7 @@ import type {
   Teaching,
   Visit,
 } from "@/types/content";
-import { visible } from "@/lib/site";
+import { clean, visible } from "@/lib/site";
 
 const filterBio = (b: Biography): Biography => ({
   ...b,
@@ -42,10 +42,10 @@ const filterBio = (b: Biography): Biography => ({
   service: visible(b.service),
 });
 
-export const getBiography = () => filterBio(biographyJson as Biography);
+export const getBiography = () => filterBio(clean<Biography>(biographyJson));
 
 export function getResearch(): Research {
-  const r = researchJson as Research;
+  const r = clean<Research>(researchJson);
   return {
     ...r,
     directions: visible(r.directions),
@@ -56,13 +56,13 @@ export function getResearch(): Research {
 }
 
 export function getPublications(): Publication[] {
-  return visible(publicationsJson as Publication[]).sort(
+  return visible(clean<Publication[]>(publicationsJson)).sort(
     (a, b) => b.year - a.year || a.title.localeCompare(b.title),
   );
 }
 
 export function getTeaching(): Teaching {
-  const t = teachingJson as Teaching;
+  const t = clean<Teaching>(teachingJson);
   return {
     courses: visible(t.courses),
     lectureNotes: visible(t.lectureNotes),
@@ -72,23 +72,25 @@ export function getTeaching(): Teaching {
 }
 
 export function getStudents(): Students {
-  const s = studentsJson as Students;
+  const s = clean<Students>(studentsJson);
   return { ...s, students: visible(s.students) };
 }
 
 export const getProjects = () =>
-  visible(projectsJson as Project[]).sort((a, b) => (b.start ?? "").localeCompare(a.start ?? ""));
+  visible(clean<Project[]>(projectsJson)).sort((a, b) =>
+    (b.start ?? "").localeCompare(a.start ?? ""),
+  );
 export const getTalks = () =>
-  visible(talksJson as Talk[]).sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
+  visible(clean<Talk[]>(talksJson)).sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
 export const getAwards = () =>
-  visible(awardsJson as Award[]).sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
+  visible(clean<Award[]>(awardsJson)).sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
 export const getVisits = () =>
-  visible(visitsJson as Visit[]).sort((a, b) => (b.start ?? "").localeCompare(a.start ?? ""));
+  visible(clean<Visit[]>(visitsJson)).sort((a, b) => (b.start ?? "").localeCompare(a.start ?? ""));
 export const getNews = () =>
-  visible(newsJson as NewsItem[]).sort((a, b) => b.date.localeCompare(a.date));
+  visible(clean<NewsItem[]>(newsJson)).sort((a, b) => b.date.localeCompare(a.date));
 
 export function getCv(): CvData {
-  const c = cvJson as CvData;
+  const c = clean<CvData>(cvJson);
   return { ...c, languages: visible(c.languages) };
 }
 
@@ -101,7 +103,9 @@ export function getPhotoEvents(): PhotoEvent[] {
     .readdirSync(PHOTO_DIR)
     .filter((f) => f.endsWith(".json"))
     .map((file) => {
-      const raw = JSON.parse(fs.readFileSync(path.join(PHOTO_DIR, file), "utf8")) as PhotoEvent;
+      const raw = clean<PhotoEvent>(
+        JSON.parse(fs.readFileSync(path.join(PHOTO_DIR, file), "utf8")),
+      );
       const slug = raw.slug || file.replace(/\.json$/, "");
       const year = raw.year || Number(raw.date.slice(0, 4));
       return { ...raw, slug, id: raw.id || slug, year, images: raw.images ?? [] };

@@ -3,9 +3,25 @@ import profileJson from "@/data/profile.json";
 import navigationJson from "@/data/navigation.json";
 import type { NavEntry, Profile, SiteConfig } from "@/types/content";
 
-export const site = siteJson as SiteConfig;
-export const profile = profileJson as Profile;
-export const navigation = (navigationJson as { items: NavEntry[] }).items;
+/**
+ * The browser editor may save empty fields as `null`. Remove them so every optional
+ * field is simply "missing" for the rest of the code.
+ */
+export function clean<T>(value: unknown): T {
+  if (Array.isArray(value)) return value.filter((v) => v !== null).map((v) => clean(v)) as T;
+  if (value && typeof value === "object") {
+    return Object.fromEntries(
+      Object.entries(value)
+        .filter(([, v]) => v !== null)
+        .map(([k, v]) => [k, clean(v)]),
+    ) as T;
+  }
+  return value as T;
+}
+
+export const site = clean<SiteConfig>(siteJson);
+export const profile = clean<Profile>(profileJson);
+export const navigation = clean<{ items: NavEntry[] }>(navigationJson).items;
 
 /** Base path for GitHub project sites (e.g. "/repo"); empty for Vercel and user sites. */
 export const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/\/$/, "");
