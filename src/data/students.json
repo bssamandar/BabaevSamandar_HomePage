@@ -6,7 +6,7 @@
   },
   "students": [
     {
-      "draft": true,
+      "draft": false,
       "name": "ELMURODOVA SITORA SAIDMURODOVNA",
       "category": "phd",
       "status": "current",
