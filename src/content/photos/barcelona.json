@@ -1,0 +1,31 @@
+{
+  "draft": false,
+  "slug": "barcelona",
+  "id": "",
+  "year": 2017,
+  "date": "2017-11-11",
+  "endDate": "",
+  "title": null,
+  "location": {
+    "en": "Barcelona",
+    "uz": "Barcelona",
+    "ru": "Barcelona"
+  },
+  "institution": null,
+  "category": "memorable",
+  "description": {
+    "en": "A Copa del Rey match took place between Barcelona and Real Murcia. It was a fantastic game, and the score was 5–1.",
+    "uz": "Ispaniya kubogi o'yini Barselona va Real Murcia komandalari o'rtasida bo'lib o'tgan edi. Ajoyib o'yin, hisob 5:1 bo'lgan edi.",
+    "ru": "Матч Кубка Испании состоялся между «Барселоной» и «Реалом Мурсией». Это была великолепная игра, счет 5:1."
+  },
+  "details": null,
+  "cover": "/photos/uploads/Barselona.webp",
+  "images": [
+    {
+      "src": "/photos/uploads/Barselona.webp",
+      "alt": null,
+      "caption": null
+    }
+  ],
+  "links": []
+}
